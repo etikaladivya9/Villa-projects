@@ -1,0 +1,3908 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Villa – Real Estate Landing</title>
+    <style>
+        @media(min-width:1441px) and (max-width:2560px) {
+            .header {
+                display: flex;
+                position: sticky;
+                justify-content: space-between;
+                align-items: center;
+                padding: 10px 10px;
+                background-color: white;
+                border-bottom: 1px solid #f0eaea;
+                color: gray;
+            }
+
+            .fa-envelope {
+                color: red;
+                margin-left: 10px;
+                padding: 4px;
+
+            }
+
+            .fa-map {
+                color: red;
+                margin-left: 20px;
+                padding: 4px;
+            }
+
+            .icons {
+                display: flex;
+                gap: 8px;
+
+            }
+
+            .fa-facebook:hover {
+                background: red;
+            }
+
+            .fa-twitter:hover {
+                background: red;
+            }
+
+            .fa-instagram:hover {
+                background: red;
+            }
+
+            .fa-linkedin:hover {
+                background: red;
+            }
+
+            .fa-brands {
+                width: 25px;
+                height: 25px;
+                background-color: gainsboro;
+                border-radius: 50%;
+                align-content: center;
+                justify-content: center;
+                padding: 4px;
+            }
+
+            .nav ul li a:hover {
+                color: red;
+            }
+
+            .nav ul li a {
+                text-decoration: none;
+                color: black;
+                font-size: 20px;
+            }
+
+            .toggle {
+                display: none;
+            }
+
+            .weeee {
+                display: none;
+            }
+
+            .Formss {
+                display: none;
+            }
+
+            .main {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 5px;
+
+            }
+
+            .nav {
+                margin-left: 800px;
+            }
+
+            ul {
+                margin-top: 40px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding-left: 0;
+                font-weight: bold;
+                gap: 50px;
+                font-size: 15px;
+                margin-top: 40px;
+            }
+
+            .fa-calendar {
+                border-bottom: 1px solid red;
+                height: 40px;
+                width: 40px;
+                border-radius: 50%;
+                background-color: red;
+                color: white;
+                padding: 10px;
+                gap: 20px;
+                padding-right: 30px;
+
+
+            }
+
+            .cal {
+                font-size: 18px;
+                font-weight: bold;
+                background-color: black;
+                color: red;
+                padding-left: 0px;
+                border-radius: 80px;
+                align-content: center;
+                margin-left: 8px;
+            }
+
+            .bnr {
+                text-align: left;
+            }
+
+            .hgv {
+                display: none;
+            }
+
+            .bnr1 {
+                text-align: left;
+                margin-bottom: 200px;
+                font-size: 80px;
+            }
+
+            .toro {
+                border: 2px solid white;
+                background-color: white;
+                color: black;
+                font-size: 40px;
+                width: 300px;
+                height: 60px;
+            }
+
+            .fea {
+                margin-top: 30px;
+                display: flex;
+                gap: px;
+            }
+
+
+            .featured {
+                display: flex;
+                margin-left: 50px;
+                margin-top: 10px;
+                gap: 30px;
+            }
+
+            .feaimg {
+                width: 350%;
+                height: 100%;
+            }
+
+            .acc {
+                margin-top: 0px;
+                width: 150%;
+                height: 700px;
+                margin-left: 500px;
+            }
+
+            .accordion-button {
+
+                display: flex;
+                justify-content: space-between;
+                justify-content: left;
+                font-size: 30px;
+
+            }
+
+            .accordion-header {
+
+                width: 100%;
+                justify-content: center;
+            }
+
+            .feahead {
+                color: orangered;
+                margin-left: 10px;
+                font-size: 40px;
+
+            }
+
+            .bestac {
+                font-size: 70px;
+            }
+
+            .accordion-button:hover {
+                color: orangered;
+            }
+
+            .accordion {
+                background: rgb(46, 28, 9);
+                font-size: 32px;
+
+            }
+
+            .featured {
+                display: flex;
+            }
+
+            .info_icon {
+                height: 00%;
+                width: 100%;
+                border: 1px solid white;
+                padding-top: 50px;
+                padding-left: 20px;
+                padding-bottom: 60px;
+                margin-left: -0px;
+                font-size: 30px;
+            }
+
+            .ii {
+                height: 80%;
+                width: 100%;
+            }
+
+            .i_info {
+
+                height: 90%;
+                width: 950px;
+                padding: 20px;
+                border-radius: 8px;
+                margin-left: -70px;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+            }
+
+            .p {
+                color: rgb(115, 117, 118);
+            }
+
+            .f {
+                justify-content: left;
+                display: flex;
+            }
+
+            .text {
+                padding-left: 10px;
+                margin-left: 0px;
+                width: 90%;
+            }
+
+            .videos {
+                margin-top: 100px;
+                height: 100%;
+                text-align: center;
+                align-content: center;
+            }
+
+            #video-play {
+                /* position: relative; */
+                top: 220px;
+                left: 550px;
+                color: orangered;
+                border: 2px solid orangered;
+                height: 50px;
+                width: 50px;
+                border-radius: 50%;
+                background-color: whitesmoke;
+                text-align: center;
+                align-content: center;
+                box-shadow: 0 0 20px 5px tomato;
+                z-index: 999;
+            }
+
+
+            .number {
+                margin-top: 80px;
+                height: 95px;
+                width: 15%;
+                background-color: rgb(230, 191, 191);
+                display: flex;
+                justify-content: space-between;
+                justify-content: center;
+                border-radius: 10px;
+                color: orangered;
+                text-align: center;
+                padding-top: 20px;
+
+            }
+
+            .num {
+                margin-top: 220px;
+                display: flex;
+                justify-content: center;
+                gap: 280px;
+            }
+
+            .write {
+                color: black;
+                padding-left: 20px;
+                font-size: 20px;
+
+            }
+
+            .dot {
+                position: relative;
+                height: 30px;
+                width: 30px;
+                border-radius: 50%;
+                background: orangered;
+                top: -35px;
+                left: 270px;
+            }
+
+            .video {
+                color: orangered;
+                padding-top: 90px;
+                font-size: 25px;
+            }
+
+            .getclosre {
+                color: white;
+                margin-top: 35px;
+                font-size: 50px;
+            }
+
+            .vidimg {
+                margin-top: 50px;
+                border-radius: 5px;
+            }
+
+            .bestdeal {
+                background-color: whitesmoke;
+                margin-top: 80px;
+                height: 950px;
+            }
+
+            .bestd {
+                color: orangered;
+                margin-top: 50px;
+                margin-left: 50px;
+                font-size: 30px;
+            }
+
+            .find {
+                margin-left: 50px;
+                font-size: 60px;
+            }
+
+            .but {
+                background: black;
+                color: white;
+                width: 190px;
+                border-radius: 10px;
+                margin-right: 10px;
+                padding: 4px;
+                padding-left: 4px;
+                padding-right: 14px;
+                padding-left: 15px;
+                padding-top: 15px;
+                padding-bottom: 15px;
+                margin: 10px;
+                margin-right: 60px;
+                font-size: 30px;
+            }
+
+            .but:hover {
+                background: orangered;
+                border: orangered;
+            }
+
+            .best {
+                display: flex;
+                gap: 850px;
+                margin-top: 20px;
+                padding-top: 10px;
+            }
+
+            .button {
+                margin-top: 130px;
+                display: flex;
+                gap: 100px;
+
+
+            }
+
+            .sideslide {
+                margin-left: 50px;
+                height: 500px;
+                width: 25%;
+                border-radius: 10px;
+                border: 1px solid #f8f4f4;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+                padding: 35px;
+
+            }
+
+            .style {
+                color: black;
+                padding-left: 150px;
+                margin-top: 20px;
+                font-size: 29px;
+            }
+
+            .slide {
+                color: gray;
+                padding-top: 30px;
+                padding-bottom: 30px;
+                font-size: 35px;
+            }
+
+            .sideslidess {
+                margin-top: 50px;
+                display: flex;
+                gap: 80px;
+                height: 500px;
+
+
+            }
+
+            .prope {
+                color: rgb(255, 17, 0);
+                align-content: center;
+                margin-left: 550px;
+                font-size: 35px;
+            }
+
+            .proper {
+
+                font-size: 90px;
+                justify-content: center;
+                margin-left: 320px;
+            }
+
+            .properties {
+                align-content: center;
+                margin-left: 650px;
+                margin-top: 80px;
+
+            }
+
+            .propimg {
+                width: 150%;
+                height: 100%;
+            }
+
+            .extrainfo {
+                margin-left: 350px;
+                width: 600px;
+                font-size: 30px;
+            }
+
+            .imgs {
+                height: 1100px;
+                width: 770PX;
+                border: 2px solid white;
+                padding-left: 20px;
+                border-radius: 5px;
+                padding-right: 20px;
+                align-content: center;
+                background-color: whitesmoke;
+                border-radius: 20px;
+                margin-left: 0px;
+                align-items: center;
+            }
+
+            .imgbody {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                justify-items: center;
+                column-gap: 70px;
+                margin-top: 50px;
+                margin-left: 5%;
+                margin-right: 15%;
+                gap: 20px;
+                row-gap: 80px;
+                margin-top: 80px;
+            }
+
+            .pic {
+                height: 60%;
+                width: 100%;
+                margin-left: 0px;
+                border-radius: 20px;
+
+            }
+
+            .price {
+                margin-top: 15px;
+                display: flex;
+                gap: 170px;
+                padding-left: 10px;
+                margin-left: 20px;
+                font-size: 30px;
+            }
+
+            .infom {
+                display: flex;
+                gap: 15px;
+                padding-left: 30px;
+                font-size: 30px;
+            }
+
+            .infomn {
+                display: flex;
+                gap: 15px;
+                padding-left: 30px;
+                font-size: 30px;
+            }
+
+            .or {
+                align-content: center;
+                padding-left: 30px;
+                margin-top: px;
+                font-size: 35px;
+            }
+
+            .orr {
+                color: orangered;
+                font-size: 35px;
+            }
+
+            .schudule {
+                background-color: rgb(12, 12, 12);
+                color: white;
+                border-radius: 30px;
+                padding-left: 25px;
+                padding-right: 25px;
+                margin-left: 200px;
+                margin-top: 20px;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                font-size: 35px;
+            }
+
+            .conta {
+                color: orangered;
+                padding-top: 90px;
+                margin-left: 1200px;
+                font-size: 30px;
+            }
+
+            .getin {
+                color: white;
+                margin-top: 35px;
+                margin-left: 950px;
+                font-size: 90px;
+            }
+
+            .backimg {
+                background-image: url(./assets/contact-bg\ \(1\).jpg);
+                height: 25%;
+                width: 148%;
+                margin-top: 100px;
+            }
+
+            .iframe {
+                margin-left: 350px;
+                margin-top: 48PX;
+                border-radius: 10PX;
+                margin-bottom: -350px;
+                width: 1200px;
+                height: 950px;
+            }
+
+            .form-control {
+                border-radius: 25px;
+                background-color: whitesmoke;
+                border: none;
+                padding: 12px 20px;
+                padding-left: 30px;
+                padding-right: 20px;
+                margin-left: 20px;
+                margin-right: 20px;
+                width: 580px;
+                font-size: 35px;
+            }
+
+            .form-label {
+                padding-top: 100px;
+                padding-left: 30px;
+            }
+
+            .Forms {
+                margin-top: 100px;
+                height: 1250px;
+                width: 650px;
+                font-size: 30px;
+                border-radius: 20px;
+                margin-left: 50px;
+                margin-top: 550px;
+                background-color: white;
+                border: 2px solid whitesmoke;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+
+
+            }
+
+            */ .sendMessage:hover {
+                background-color: orangered;
+                border: orangered;
+            }
+
+            .sendMessage {
+                background: black;
+                color: aliceblue;
+                border-radius: 100px;
+                padding-top: 20px;
+                padding-bottom: 20px;
+                padding-left: 20px;
+                padding-right: 20px;
+                margin-top: 100px;
+                margin-left: 140px;
+                width: 45%;
+                font-size: 35px;
+            }
+
+            .mailcont {
+                display: flex;
+                gap: 50px;
+                margin-left: 250px;
+            }
+
+            .emco {
+                height: 80px;
+                width: 100px;
+            }
+
+            .conmail {
+                height: 150px;
+                width: 450px;
+                margin-top: -150px;
+                padding-left: 15px;
+                padding-right: 1px;
+                border-radius: 15px;
+                justify-content: center;
+                padding-top: 30px;
+                font-size: 30px;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+            }
+
+            .foot {
+                background: 35px black;
+                color: aliceblue;
+                text-align: center;
+                font-size: 30px;
+                margin-top: 200px;
+                padding: 20px 20px 20px 20px;
+            }
+
+            .file {
+                height: 70px;
+                width: 70px;
+                border-radius: 50%;
+                background-color: orangered;
+                text-align: center;
+                align-content: center;
+                position: relative;
+                top: -25px;
+                left: -30px;
+            }
+
+            /* .fa-solid {
+                color:orangered;
+            } */
+
+            .fa-file-signature {
+                color: aliceblue;
+                font-size: 40px;
+                margin-left: 10px;
+            }
+        }
+
+        @media (min-width:1025px) and (max-width:1440px) {
+
+            .header {
+                display: flex;
+                position: sticky;
+                justify-content: space-between;
+                align-items: center;
+                padding: 10px 10px;
+                background-color: white;
+                border-bottom: 1px solid #f0eaea;
+                color: gray;
+            }
+
+            .fa-envelope {
+                color: red;
+                margin-left: 10px;
+                padding: 4px;
+
+            }
+
+            .fa-map {
+                color: red;
+                margin-left: 20px;
+                padding: 4px;
+            }
+
+            .icons {
+                display: flex;
+                gap: 8px;
+
+            }
+
+            .fa-facebook:hover {
+                background: red;
+            }
+
+            .fa-twitter:hover {
+                background: red;
+            }
+
+            .fa-instagram:hover {
+                background: red;
+            }
+
+            .fa-linkedin:hover {
+                background: red;
+            }
+
+            .fa-brands {
+                width: 25px;
+                height: 25px;
+                background-color: gainsboro;
+                border-radius: 50%;
+                align-content: center;
+                justify-content: center;
+                padding: 4px;
+            }
+
+            .nav ul li a:hover {
+                color: red;
+            }
+
+            .nav ul li a {
+                text-decoration: none;
+                color: black;
+            }
+
+            .main {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 5px;
+            }
+
+            .toggle {
+                display: none;
+            }
+
+            .weeee {
+                display: none;
+            }
+
+            .Formss {
+                display: none;
+            }
+
+            .nav {
+                margin-left: 600px;
+            }
+
+            ul {
+                margin-top: 40px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding-left: 0;
+                font-weight: bold;
+                gap: 50px;
+                font-size: 15px;
+                margin-top: 40px;
+            }
+
+            .fa-calendar {
+                border-bottom: 1px solid red;
+                height: 40px;
+                width: 40px;
+                border-radius: 50%;
+                background-color: red;
+                color: white;
+                padding: 10px;
+                gap: 20px;
+                padding-right: 30px;
+
+
+            }
+
+            .cal {
+                font-size: 18px;
+                font-weight: bold;
+                background-color: black;
+                color: red;
+                padding-left: 0px;
+                border-radius: 80px;
+                align-content: center;
+                margin-left: 8px;
+            }
+
+            .bnr {
+                text-align: left;
+            }
+
+            .hgv {
+                display: none;
+            }
+
+            .toro {
+                border: 2px solid white;
+                background-color: white;
+                color: black;
+                font-size: 30px;
+                width: 250px;
+                height: 50px;
+            }
+
+            .bnr1 {
+                text-align: left;
+                margin-bottom: 200px;
+                font-size: 60px;
+            }
+
+            .fea {
+                margin-top: 50px;
+                display: flex;
+                gap: 4px;
+            }
+
+            .featured {
+                display: flex;
+                margin-left: 20px;
+                margin-top: 10px;
+                gap: 0px;
+            }
+
+            .feaimg {
+                margin-left: 40px;
+                width: 320%;
+                height: 50%;
+            }
+
+            .acc {
+                margin-top: 0px;
+                width: 120%;
+                height: 800px;
+                margin-left: 350px;
+            }
+
+            .accordion-button {
+                display: flex;
+                justify-content: space-between;
+                justify-content: left;
+                font-size: 25px;
+            }
+
+            .accordion-header {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .feahead {
+                color: orangered;
+                margin-left: 10px;
+                font-size: 20px;
+
+            }
+
+            .bestac {
+                font-size: 40px;
+            }
+
+            .accordion-button:hover {
+                color: orangered;
+            }
+
+            .accordion {
+                background: rgb(46, 28, 9);
+                font-size: 25px;
+            }
+
+            .featured {
+                display: flex;
+            }
+
+            .info_icon {
+                height: 00%;
+                width: 80%;
+                border: 1px solid white;
+                padding-top: 50px;
+                padding-left: 20px;
+                padding-bottom: 50px;
+                margin-left: 0px;
+            }
+
+            .i_info {
+
+                height: 50%;
+                width: 800px;
+                padding: 0px;
+                border-radius: 8px;
+                margin-left: -40px;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+            }
+
+            .p {
+                color: rgb(115, 117, 118);
+            }
+
+            .f {
+                justify-content: left;
+                display: flex;
+            }
+
+            .text {
+                padding-left: 10px;
+                margin-left: 0px;
+                width: 90%;
+            }
+
+            .videos {
+                margin-top: 100px;
+                height: 100%;
+                text-align: center;
+                align-content: center;
+                margin-top: -280px;
+            }
+
+            #video-play {
+                /* position: relative; */
+                top: 220px;
+                left: 550px;
+                color: orangered;
+                border: 2px solid orangered;
+                height: 50px;
+                width: 50px;
+                border-radius: 50%;
+                background-color: whitesmoke;
+                text-align: center;
+                align-content: center;
+                box-shadow: 0 0 20px 5px tomato;
+                z-index: 999;
+            }
+
+
+
+            .number {
+                margin-top: 80px;
+                height: 95px;
+                width: 15%;
+                background-color: rgb(230, 191, 191);
+                display: flex;
+                justify-content: space-between;
+                justify-content: center;
+                border-radius: 10px;
+                color: orangered;
+                text-align: center;
+                padding-top: 15px;
+                padding-right: 5px;
+
+            }
+
+            .num {
+                margin-top: 220px;
+                display: flex;
+                justify-content: center;
+                gap: 280px;
+            }
+
+            .write {
+                color: black;
+                padding-left: 20px;
+                font-size: 18px;
+
+            }
+
+            .dot {
+                position: relative;
+                height: 30px;
+                width: 30px;
+                border-radius: 50%;
+                background: orangered;
+                top: -25px;
+                left: 180px;
+            }
+
+            .video {
+                color: orangered;
+                padding-top: 90px;
+                font-size: 25px;
+            }
+
+            .getclosre {
+                color: white;
+                margin-top: 35px;
+                font-size: 50px;
+            }
+
+            .vidimg {
+                margin-top: 50px;
+                border-radius: 5px;
+            }
+
+            .bestdeal {
+                background-color: whitesmoke;
+                margin-top: 80px;
+                height: 950px;
+            }
+
+            .bestd {
+                color: orangered;
+                margin-top: 50px;
+                margin-left: 30px;
+                font-size: 25px;
+            }
+
+            .find {
+                margin-left: 30px;
+                font-size: 30px;
+            }
+
+            .but {
+                background: black;
+                color: white;
+                width: 180px;
+                border-radius: 10px;
+                margin-right: 10px;
+                padding: 4px;
+                padding-left: 4px;
+                padding-right: 14px;
+                padding-left: 15px;
+                padding-top: 15px;
+                padding-bottom: 15px;
+                margin: 1px;
+                margin-right: px;
+                font-size: 22px;
+            }
+
+            .but:hover {
+                background: orangered;
+                border: orangered;
+            }
+
+            .best {
+                display: flex;
+                gap: 420px;
+                margin-top: 20px;
+                padding-top: 10px;
+            }
+
+            .button {
+                margin-top: 130px;
+                display: flex;
+                gap: 40px;
+            }
+
+            .sideslide {
+                margin-left: 30px;
+                height: 550px;
+                width: 26%;
+                border-radius: 10px;
+                border: 1px solid #f8f4f4;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+                padding: 10px;
+            }
+
+            .style {
+                color: black;
+                padding-left: 180px;
+                margin-top: px;
+                font-size: 25px;
+            }
+
+            .slide {
+                color: gray;
+                padding-top: px;
+                padding-bottom: px;
+                font-size: 25px;
+            }
+
+            .sideslidess {
+                margin-top: 50px;
+                display: flex;
+                gap: 20px;
+                height: 500px;
+            }
+
+            .prope {
+                color: rgb(255, 17, 0);
+                align-content: center;
+                margin-left: 550px;
+                font-size: 35px;
+            }
+
+            .proper {
+                font-size: 90px;
+                justify-content: center;
+                margin-left: 320px;
+            }
+
+            .properties {
+                align-content: center;
+                margin-left: 650px;
+                margin-top: 80px;
+
+            }
+
+            .propimg {
+                width: 150%;
+                height: 110%;
+            }
+
+            .extrainfo {
+                margin-left: 200px;
+                width: 1100px;
+                font-size: 30px;
+            }
+
+            .prope {
+                margin-left: -90px;
+                font-size: 25px;
+            }
+
+            .proper {
+                margin-left: -180px;
+                font-size: 45px;
+            }
+
+            .imgs {
+                height: 700px;
+                width: 350PX;
+                border: 2px solid white;
+                padding-left: 20px;
+                border-radius: 5px;
+                padding-right: 20px;
+                align-content: center;
+                background-color: whitesmoke;
+                border-radius: 20px;
+                margin-left: 20px;
+                align-items: center;
+            }
+
+            .imgbody {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                justify-items: center;
+                column-gap: 70px;
+                margin-top: 50px;
+                margin-left: 5%;
+                margin-right: 15%;
+                gap: 90px;
+                row-gap: 80px;
+                margin-top: 80px;
+            }
+
+            .pic {
+                height: 40%;
+                width: 100%;
+                border-radius: 10px;
+
+            }
+
+            .price {
+                margin-top: 15px;
+                display: flex;
+                gap: 100px;
+                padding-left: 10px;
+                margin-left: 20px;
+                font-size: 20px;
+            }
+
+            .infom {
+                display: flex;
+                gap: 10px;
+                padding-left: 20px;
+                font-size: 20px;
+            }
+
+            .infomn {
+                display: flex;
+                gap: 10px;
+                padding-left: 20px;
+                font-size: 20px;
+            }
+
+            .or {
+                align-content: center;
+                padding-left: 30px;
+                margin-top: px;
+                font-size: 20px;
+            }
+
+            .orr {
+                color: orangered;
+                font-size: 20px;
+            }
+
+            .schudule {
+                background-color: rgb(12, 12, 12);
+                color: white;
+                border-radius: 30px;
+                padding-left: 25px;
+                padding-right: 25px;
+                margin-left: 60px;
+                margin-top: 20px;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                font-size: 20px;
+            }
+
+            .conta {
+                color: orangered;
+                padding-top: 90px;
+                margin-left: 650px;
+                font-size: 25px;
+            }
+
+            .getin {
+                color: white;
+                margin-top: 35px;
+                margin-left: 520px;
+                font-size: 50px;
+            }
+
+            .backimg {
+                background-image: url(./assets/contact-bg\ \(1\).jpg);
+                height: 15%;
+                width: 150%;
+                margin-top: 100px;
+            }
+
+            .iframe {
+                margin-left: 100px;
+                margin-top: 100PX;
+                border-radius: 10PX;
+                margin-bottom: -150px;
+                width: 650px;
+                height: 650px;
+            }
+
+            .form-control {
+                border-radius: 25px;
+                background-color: whitesmoke;
+                border: none;
+                padding: 12px 20px;
+                padding-left: 30px;
+                padding-right: 20px;
+                margin-left: 20px;
+                margin-right: 20px;
+                width: 450px;
+                font-size: 25px;
+            }
+
+            .form-label {
+                padding-top: 30px;
+                padding-left: 30px;
+            }
+
+
+            .Forms {
+                margin-top: 1000px;
+                height: 800px;
+                width: 490px;
+                font-size: 25px;
+                border-radius: 20px;
+                margin-left: -120px;
+                margin-top: 490px;
+                background-color: white;
+                border: 2px solid whitesmoke;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+            }
+
+            .sendMessage:hover {
+                background-color: orangered;
+                border: orangered;
+            }
+
+            .sendMessage {
+                background: black;
+                color: aliceblue;
+                border-radius: 100px;
+                padding-top: 20px;
+                padding-bottom: 20px;
+                padding-left: 10px;
+                padding-right: 20px;
+                margin-top: 70px;
+                margin-left: 100px;
+                width: 50%;
+                font-size: 20px;
+            
+            }
+
+            .mailcont {
+                display: flex;
+                gap: 140px;
+                margin-left: 0px;
+            }
+
+            .emco {
+                height: 50px;
+                width: 50px;
+            }
+
+            .conmail {
+                height: 80px;
+                width: 200px;
+                margin-top: -90px;
+                padding-left: 1px;
+                padding-right: 1px;
+                border-radius: 15px;
+                justify-content: center;
+                padding-top: 20px;
+                font-size: 15px;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+            }
+
+            .foot {
+                background: 35px black;
+                color: aliceblue;
+                text-align: center;
+                font-size: 25px;
+                margin-top: 90px;
+                padding: 20px 20px 20px 20px;
+            }
+
+            .file {
+                height: 70px;
+                width: 70px;
+                border-radius: 50%;
+                background-color: orangered;
+                text-align: center;
+                align-content: center;
+                position: relative;
+                top: -25px;
+                left: px;
+            }
+
+            /* 
+            .fa-solid {
+                color:    orangered       } */
+
+            .fa-file-signature {
+                color: aliceblue;
+                font-size: 40px;
+                margin-left: 10px;
+            }
+        }
+
+        @media (min-width:768px) and (max-width:1024px) {
+            .header {
+                display: flex;
+                position: sticky;
+                justify-content: space-between;
+                align-items: center;
+                padding: 10px 10px;
+                background-color: white;
+                border-bottom: 1px solid #f0eaea;
+                color: gray;
+            }
+
+            .fa-envelope {
+                color: red;
+                margin-left: 10px;
+                padding: 4px;
+
+            }
+
+            .fa-map {
+                color: red;
+                margin-left: 20px;
+                padding: 4px;
+            }
+
+            .icons {
+                display: flex;
+                gap: 8px;
+
+            }
+
+            .fa-facebook:hover {
+                background: red;
+            }
+
+            .fa-twitter:hover {
+                background: red;
+            }
+
+            .fa-instagram:hover {
+                background: red;
+            }
+
+            .fa-linkedin:hover {
+                background: red;
+            }
+
+            .fa-brands {
+                width: 25px;
+                height: 25px;
+                background-color: gainsboro;
+                border-radius: 50%;
+                align-content: center;
+                justify-content: center;
+                padding: 4px;
+            }
+
+            .nav ul li a:hover {
+                color: red;
+            }
+
+            .nav ul li a {
+                text-decoration: none;
+                color: black;
+            }
+
+            .main {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 5px;
+            }
+
+            .toggle {
+                display: none;
+            }
+
+            .weeee {
+                display: none;
+            }
+
+            .Formss {
+                display: none;
+            }
+
+            .nav {
+                margin-left: 0400px;
+            }
+
+            ul {
+                margin-top: 40px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding-left: 0;
+                font-weight: bold;
+                gap: 15px;
+                font-size: 10px;
+                margin-top: 40px;
+            }
+
+            .fa-calendar {
+                border-bottom: 1px solid red;
+                height: 40px;
+                width: 40px;
+                border-radius: 50%;
+                background-color: red;
+                color: white;
+                padding: 10px;
+                gap: 20px;
+                padding-right: 30px;
+
+
+            }
+
+            .cal {
+                font-size: 18px;
+                font-weight: bold;
+                background-color: black;
+                color: red;
+                padding-left: 0px;
+                border-radius: 80px;
+                align-content: center;
+                margin-left: px;
+            }
+
+            .hgv {
+                display: none;
+            }
+
+            .bnr {
+                text-align: left;
+            }
+
+            .toro {
+                border: 2px solid white;
+                background-color: white;
+                color: black;
+                font-size: 20px;
+                width: 230px;
+                height: 40px;
+
+            }
+
+            .bnr1 {
+                text-align: left;
+                margin-bottom: 200px;
+                font-size: 40px;
+            }
+
+            .fea {
+                display: flex;
+                gap: px;
+            }
+
+            .featured {
+                /* display: flex; */
+                margin-left: 10px;
+                margin-top: 90px;
+                gap: 0px;
+            }
+
+            .feaimg {
+                width: 100%;
+                height: 50%;
+                margin-left: 30px;
+            }
+
+            .acc {
+                margin-top: 0px;
+                width: 150%;
+                height: 750px;
+                margin-left: 220px;
+            }
+
+            .accordion-button {
+                display: flex;
+                font-size: 15px;
+
+            }
+
+            .accordion-header {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .feahead {
+                color: orangered;
+                margin-left: 240px;
+                margin-top: -620px;
+                font-size: 15px;
+
+            }
+
+            .bestac {
+                margin-left: 240px;
+                /* margin-top: -600px;  */
+                font-size: 15px;
+            }
+
+            .accordion-button:hover {
+                color: orangered;
+            }
+
+            .accordion {
+                width: 20%;
+                margin-left: 240px;
+                background: rgb(46, 28, 9);
+                font-size: 15px;
+
+            }
+
+            .featured {
+                display: flex;
+                gap: px;
+            }
+
+            .ii {
+                width: 90%;
+                height: 90%;
+                padding-left: 5px;
+                padding-top: 10px;
+
+            }
+
+            .info_icon {
+
+                width: 85%;
+                border: 1px solid white;
+
+
+            }
+
+            .i_info {
+
+                height: 83%;
+                width: 220px;
+
+                font-size: 11px;
+                border-radius: 8px;
+                margin-top: -750px;
+                margin-left: 800px;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+            }
+
+            .videos {
+                margin-top: 400px;
+                height: 100%;
+                text-align: center;
+                align-content: center;
+                margin-top: 80px;
+            }
+
+            #video-play {
+                position: relative;
+                top: -90px;
+                width: 50px;
+                color: orangered;
+                border: 2px solid orangered;
+                height: 50px;
+                width: 50px;
+                border-radius: 50%;
+                background-color: whitesmoke;
+                text-align: center;
+                align-content: center;
+                box-shadow: 0 0 20px 5px tomato;
+                z-index: 999999;
+
+            }
+
+
+            .number {
+                margin-top: 80px;
+                height: 70px;
+                width: 13%;
+                background-color: rgb(230, 191, 191);
+                display: flex;
+                justify-content: space-between;
+                justify-content: center;
+                border-radius: 10px;
+                color: orangered;
+                text-align: center;
+                padding-top: 10px;
+                padding-right: 10px;
+
+
+            }
+
+            .num {
+                margin-top: 100px;
+                display: flex;
+                justify-content: center;
+                gap: 190px;
+            }
+
+            .write {
+                color: black;
+                padding-left: 20px;
+                font-size: 12px;
+
+            }
+
+            .dot {
+                position: relative;
+                height: 15px;
+                width: 20px;
+                border-radius: 50%;
+                background: orangered;
+                top: -18px;
+                left: 128px;
+            }
+
+            .video {
+                color: orangered;
+                padding-top: 90px;
+                font-size: 15px;
+            }
+
+            .getclosre {
+                color: white;
+                margin-top: 35px;
+                font-size: 25px;
+            }
+
+            .vidimg {
+                margin-top: 50px;
+                border-radius: 5px;
+                height: 80%;
+                width: 60%;
+                padding-bottom: 0px;
+            }
+
+            .bestdeal {
+                background-color: whitesmoke;
+                margin-top: 80px;
+                height: 750px;
+            }
+
+            .bestd {
+                color: orangered;
+                margin-top: 30px;
+                margin-left: 30px;
+                font-size: 15px;
+                font: bold;
+            }
+
+            .find {
+                margin-left: 30px;
+                font-size: 30px;
+            }
+
+            .but {
+                background: black;
+                color: white;
+                width: 150px;
+                border-radius: 10px;
+                margin-right: 10px;
+                /* padding: 4px; */
+
+                padding-right: 10px;
+                padding-left: 10px;
+                padding-top: 10px;
+                padding-bottom: 10px;
+                margin: 1px;
+                margin-right: px;
+                font-size: 20px;
+            }
+
+            .but:hover {
+                background: orangered;
+                border: orangered;
+            }
+
+            .best {
+                display: flex;
+                gap: 120px;
+                margin-top: 20px;
+                padding-top: 10px;
+            }
+
+            .button {
+                margin-top: 80px;
+                display: flex;
+                gap: 30px;
+            }
+
+            .sideslide {
+                margin-left: 30px;
+                height: 480px;
+                width: 26%;
+                border-radius: 10px;
+                border: 1px solid #f8f4f4;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+                padding: 10px;
+            }
+
+            .style {
+                color: black;
+                padding-left: 100px;
+                margin-top: px;
+                font-size: 20px;
+            }
+
+            .slide {
+                color: gray;
+                padding-top: px;
+                padding-bottom: px;
+                font-size: 20px;
+            }
+
+            .sideslidess {
+                margin-top: 50px;
+                display: flex;
+                gap: 20px;
+                height: 500px;
+            }
+
+            .prope {
+                color: rgb(255, 17, 0);
+                align-content: center;
+                margin-left: 550px;
+                font-size: 35px;
+            }
+
+            .proper {
+                font-size: 90px;
+                justify-content: center;
+                margin-left: 320px;
+            }
+
+            .properties {
+                align-content: center;
+                margin-left: 650px;
+                margin-top: 80px;
+
+            }
+
+            .propimg {
+                width: 170%;
+                height: 95%;
+            }
+
+            .extrainfo {
+                margin-left: 160px;
+                width: 1100px;
+                font-size: 22px;
+            }
+
+            .prope {
+                margin-left: -250px;
+                font-size: 15px;
+            }
+
+            .proper {
+                margin-left: -380px;
+                font-size: 35px;
+            }
+
+            .imgs {
+                height: 650px;
+                width: 450PX;
+                border: 2px solid white;
+                padding-left: 40px;
+                border-radius: 5px;
+                padding-right: 1px;
+                align-content: center;
+                background-color: whitesmoke;
+                border-radius: 20px;
+                margin-left: 0px;
+                align-items: center;
+            }
+
+            .imgbody {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                justify-items: center;
+                column-gap: 70px;
+                margin-top: 50px;
+                margin-left: 5%;
+                margin-right: 15%;
+                gap: 30px;
+                row-gap: 80px;
+                margin-top: 80px;
+            }
+
+            .pic {
+                height: 50%;
+                width: 90%;
+                margin-top: 10px;
+                border-radius: 20px;
+
+            }
+
+            .price {
+                margin-top: 15px;
+                display: flex;
+                gap: 100px;
+                padding-left: 10px;
+                margin-left: 20px;
+                font-size: 15px;
+            }
+
+            .infom {
+                display: flex;
+                gap: 10px;
+                padding-left: 30px;
+                font-size: 20px;
+            }
+
+            .infomn {
+                display: flex;
+                gap: 15px;
+                padding-left: 30px;
+                font-size: 20px;
+            }
+
+            .or {
+                align-content: center;
+                padding-left: 15px;
+                margin-top: px;
+                font-size: 24px;
+            }
+
+            .orr {
+                color: orangered;
+                font-size: 20px;
+            }
+
+            .schudule {
+                background-color: rgb(12, 12, 12);
+                color: white;
+                border-radius: 30px;
+                padding-left: 25px;
+                padding-right: 25px;
+                margin-left: 100px;
+                margin-top: 10px;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                font-size: 20px;
+            }
+
+            .conta {
+                color: orangered;
+                padding-top: 90px;
+                margin-left: 420px;
+                font-size: 20px;
+            }
+
+            .getin {
+                color: white;
+                margin-top: 25px;
+                margin-left: 320px;
+                font-size: 40px;
+            }
+
+            .backimg {
+                background-image: url(./assets/contact-bg\ \(1\).jpg);
+                height: 10%;
+                width: 153%;
+                margin-top: 100px;
+            }
+
+            .iframe {
+                margin-left: 50px;
+                margin-top: 140PX;
+                border-radius: 10PX;
+                margin-bottom: -150px;
+                width: 350px;
+                height: 450px;
+            }
+
+            .form-control {
+                border-radius: 25px;
+                background-color: whitesmoke;
+                border: none;
+                padding: 12px 20px;
+                padding-left: 30px;
+                padding-right: 20px;
+                margin-left: 20px;
+                margin-right: 20px;
+                width: 330px;
+                font-size: 15px;
+            }
+
+            .form-label {
+                padding-top: 30px;
+                padding-left: 30px;
+            }
+
+
+            .Forms {
+                margin-top: 00px;
+                height: 550px;
+                width: 380px;
+                font-size: 15px;
+                border-radius: 20px;
+                margin-left: -200px;
+                margin-top: 490px;
+                background-color: white;
+                border: 2px solid whitesmoke;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+            }
+
+            .sendMessage:hover {
+                background-color: orangered;
+                border: orangered;
+            }
+
+            .sendMessage {
+                background: black;
+                color: aliceblue;
+                border-radius: 100px;
+                padding-top: 10px;
+                padding-bottom: 10px;
+                padding-left: 10px;
+                padding-right: 10px;
+                margin-top: 30px;
+                margin-left: 100px;
+                width: 40%;
+                font-size: 15px;
+                */
+            }
+
+            .mailcont {
+                display: flex;
+                gap: 10px;
+                margin-left: -100px;
+            }
+
+            .emco {
+                height: 30px;
+                width: 30px;
+            }
+
+            .conmail {
+                height: 60px;
+                width: 170px;
+                margin-top: -80px;
+                padding-left: 1px;
+                padding-right: 1px;
+                border-radius: 15px;
+                justify-content: center;
+                padding-top: 10px;
+                font-size: 15px;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+            }
+
+            .foot {
+                background: 35px black;
+                color: aliceblue;
+                text-align: center;
+                font-size: 15px;
+                margin-top: 90px;
+                padding: 10px 10px 10px 10px;
+            }
+
+            .file {
+                height: 70px;
+                width: 70px;
+                border-radius: 50%;
+                background-color: orangered;
+                text-align: center;
+                align-content: center;
+                position: relative;
+                top: -25px;
+                left: px;
+            }
+
+            .fa-file-signature {
+                color: aliceblue;
+                font-size: 40px;
+                margin-left: 10px;
+            }
+
+        }
+
+        @media (min-width:426px) and (max-width:768px) {
+            .header {
+                display: flex;
+                position: sticky;
+                justify-content: space-between;
+                align-items: center;
+                padding: 10px 10px;
+                background-color: white;
+                border-bottom: 1px solid #f0eaea;
+                color: gray;
+            }
+
+            .fa-envelope {
+                color: red;
+                margin-left: 10px;
+                padding: 4px;
+
+            }
+
+            .hgv {
+                display: none;
+            }
+
+            .weeee {
+                display: none;
+            }
+
+            .fa-map {
+                color: red;
+                margin-left: 20px;
+                padding: 4px;
+            }
+
+            .icons {
+                display: flex;
+                gap: 8px;
+
+            }
+
+            .fa-facebook:hover {
+                background: red;
+            }
+
+            .fa-twitter:hover {
+                background: red;
+            }
+
+            .fa-instagram:hover {
+                background: red;
+            }
+
+            .fa-linkedin:hover {
+                background: red;
+            }
+
+            .fa-brands {
+                width: 25px;
+                height: 25px;
+                background-color: gainsboro;
+                border-radius: 50%;
+                align-content: center;
+                justify-content: center;
+                padding: 4px;
+            }
+
+            .nav ul li a:hover {
+                color: red;
+            }
+
+            .nav ul li a {
+                text-decoration: none;
+                color: black;
+            }
+
+            .main {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 5px;
+            }
+
+            .toggle {
+                display: none;
+            }
+
+            .Formss {
+                display: none;
+            }
+
+            .nav {
+                margin-left: 150px;
+            }
+
+            ul {
+                margin-top: 40px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding-left: 0;
+                font-weight: bold;
+                gap: 15px;
+                font-size: 10px;
+                margin-top: 40px;
+            }
+
+            .fa-calendar {
+                border-bottom: 1px solid red;
+                height: 40px;
+                width: 40px;
+                border-radius: 50%;
+                background-color: red;
+                color: white;
+                padding: 10px;
+                gap: 20px;
+                padding-right: 30px;
+
+
+            }
+
+            .cal {
+                font-size: 18px;
+                font-weight: bold;
+                background-color: black;
+                color: red;
+                padding-left: 0px;
+                border-radius: 80px;
+                align-content: center;
+                margin-left: px;
+            }
+
+            .toro {
+                border: 2px solid white;
+                background-color: white;
+                color: black;
+                font-size: 15px;
+                width: 120px;
+                height: 30px;
+                margin-bottom: px;
+            }
+
+            .bnr1 {
+                margin-top: 10px;
+                text-align: left;
+                margin-bottom: 200px;
+                font-size: 35px;
+                margin-bottom: -0px;
+
+            }
+
+            .fea {
+                display: flex;
+                gap: px;
+            }
+
+            .featured {
+                /* display: flex; */
+                margin-left: 5px;
+                margin-top: 40px;
+                gap: 0px;
+            }
+
+            .feaimg {
+                width: 60%;
+                height: 75%;
+            }
+
+            .acc {
+                margin-top: 30px;
+                margin-top: 0px;
+                width: 40%;
+                height: 0px;
+                margin-left: 30px;
+            }
+
+            .accordion-button {
+                /* display: flex; */
+                font-size: 14px;
+
+            }
+
+            .accordion-header {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .feahead {
+                margin-top: -390px;
+                color: orangered;
+                margin-left: 260px;
+                font-size: 10px;
+
+            }
+
+            .bestac {
+                margin-left: 260px;
+                font-size: 15px;
+                width: 100px;
+            }
+
+            .accordion-button:hover {
+                color: orangered;
+            }
+
+            .accordion {
+                margin-top: 0px;
+                width: 100%;
+                /* background: rgb(46, 28, 9); */
+                font-size: 12px;
+
+            }
+
+            .featured {
+                margin-top: 90px;
+                /* display: flex; */
+                gap: px;
+            }
+
+            .ii {
+                width: 100%;
+                height: 100%;
+                padding-left: 10px;
+                padding-top: 10px;
+
+            }
+
+            .info_icon {
+
+                width: 75%;
+                border: 1px solid white;
+                padding-bottom: px;
+
+            }
+
+            .i_info {
+                margin-top: 00px;
+                height: 80%;
+                width: 150px;
+                padding: px;
+                font-size: 11px;
+                border-radius: 8px;
+                margin-left: 610px;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+            }
+
+            .videos {
+                margin-top: 100px;
+                height: 80%;
+                text-align: center;
+                align-content: center;
+
+            }
+
+            .number {
+                margin-top: 80px;
+                height: 70px;
+                width: 18%;
+                background-color: rgb(230, 191, 191);
+                display: flex;
+                justify-content: space-between;
+                justify-content: center;
+                border-radius: 10px;
+                color: orangered;
+                text-align: center;
+                padding-top: 10px;
+                padding-right: 10px;
+
+
+            }
+
+            .num {
+                margin-top: 120px;
+                display: flex;
+                justify-content: center;
+                gap: 130px;
+            }
+
+            .write {
+                color: black;
+                padding-left: 20px;
+                font-size: 12px;
+
+            }
+
+            .dot {
+                position: relative;
+                height: 20px;
+                width: 20px;
+                border-radius: 50%;
+                background: orangered;
+                top: -18px;
+                left: 128px;
+            }
+
+            .video {
+
+                color: orangered;
+                padding-top: 90px;
+                font-size: 15px;
+            }
+
+            .getclosre {
+                color: white;
+                margin-top: 35px;
+                font-size: 25px;
+            }
+
+            /* .bimg{
+            height: 80%;
+            width: 100%;
+        } */
+
+            .vidimg {
+                margin-top: 100px;
+                border-radius: 5px;
+                height: 70%;
+                width: 60%;
+                padding-bottom: 0px;
+            }
+
+            .bestdeal {
+                background-color: whitesmoke;
+                margin-top: 80px;
+                height: 700px;
+            }
+
+            .bestd {
+                color: orangered;
+                margin-top: 30px;
+                margin-left: 20px;
+                font-size: 15px;
+            }
+
+            .find {
+                margin-left: 20px;
+                font-size: 25px;
+            }
+
+            .but {
+                background: black;
+                color: white;
+                width: 100px;
+                border-radius: 10px;
+                padding-right: px;
+                padding-left: px;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                margin: 1px;
+                margin-right: px;
+                font-size: 15px;
+            }
+
+            .but:hover {
+                background: orangered;
+                border: orangered;
+            }
+
+            .best {
+                display: flex;
+                gap: 130px;
+                margin-top: 20px;
+                padding-top: 10px;
+            }
+
+            .button {
+                margin-top: 80px;
+                display: flex;
+                gap: 30px;
+            }
+
+            .sideslide {
+                margin-left: 30px;
+                height: 450px;
+                width: 26%;
+                border-radius: 10px;
+                border: 1px solid #f8f4f4;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+                padding: 10px;
+            }
+
+            .style {
+                color: black;
+                padding-left: 10px;
+                margin-top: px;
+                font-size: 15px;
+            }
+
+            .slide {
+                color: gray;
+                padding-top: px;
+                padding-bottom: px;
+                font-size: 18px;
+            }
+
+            .sideslidess {
+                margin-top: 50px;
+                display: flex;
+                gap: px;
+                height: 400px;
+            }
+
+            .prope {
+                color: rgb(255, 17, 0);
+                align-content: center;
+                margin-left: -300px;
+                font-size: 15px;
+            }
+
+            .proper {
+                font-size: 30px;
+                justify-content: center;
+                margin-left: -400px;
+            }
+
+            .properties {
+                align-content: center;
+                margin-left: 650px;
+                margin-top: 80px;
+
+            }
+
+            .propimg {
+                margin-left: 40px;
+                width: 150%;
+                height: 110%;
+            }
+
+            .extrainfo {
+                margin-left: 160px;
+                width: 1100px;
+                font-size: 20px;
+            }
+
+            .imgs {
+                height: 750px;
+                width: 550PX;
+                border: 2px solid white;
+                padding-left: 40px;
+                border-radius: 5px;
+                padding-right: 1px;
+                align-content: center;
+                background-color: whitesmoke;
+                border-radius: 20px;
+                margin-left: 70px;
+                align-items: center;
+            }
+
+            .imgbody {
+                display: grid;
+                grid-template-columns: repeat(1, 1fr);
+                justify-items: center;
+                column-gap: 70px;
+                margin-top: 50px;
+                margin-left: 5%;
+                margin-right: 15%;
+                gap: 30px;
+                row-gap: 80px;
+                margin-top: 70px;
+            }
+
+            .pic {
+                height: 45%;
+                width: 85%;
+                margin-top: 10px;
+                border-radius: 20px;
+                margin-left: 20px;
+
+            }
+
+            .price {
+                margin-top: 15px;
+                display: flex;
+                gap: 100px;
+                padding-left: 10px;
+                margin-left: 20px;
+                font-size: 25px;
+            }
+
+            .infom {
+                display: flex;
+                gap: 50px;
+                padding-left: 30px;
+                font-size: 25px;
+            }
+
+            .infomn {
+                display: flex;
+                gap: 20px;
+                padding-left: 30px;
+                font-size: 25px;
+            }
+
+            .or {
+                align-content: center;
+                padding-left: 15px;
+                margin-top: px;
+                font-size: 30px;
+            }
+
+            .orr {
+                color: orangered;
+                font-size: 30px;
+            }
+
+            .schudule {
+                background-color: rgb(12, 12, 12);
+                color: white;
+                border-radius: 30px;
+                padding-left: 30px;
+                padding-right: 25px;
+                margin-left: 100px;
+                margin-top: 10px;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                font-size: 25px;
+            }
+
+            .conta {
+                color: orangered;
+                padding-top: 90px;
+                margin-left: 300px;
+                font-size: 15px;
+            }
+
+            .getin {
+                color: white;
+                margin-top: 25px;
+                margin-left: 220px;
+                font-size: 30px;
+            }
+
+            .backimg {
+                background-image: url(./assets/contact-bg\ \(1\).jpg);
+                height: 10%;
+                width: 160%;
+                margin-top: 80px;
+            }
+
+            .iframe {
+                margin-left: 50px;
+                margin-top: 190PX;
+                border-radius: 10PX;
+                margin-bottom: -150px;
+                width: 350px;
+                height: 450px;
+            }
+
+            .form-control {
+                border-radius: 25px;
+                background-color: whitesmoke;
+                border: none;
+                padding: 12px 20px;
+                padding-left: 30px;
+                padding-right: 20px;
+                margin-left: 20px;
+                margin-right: 20px;
+                width: 250px;
+                font-size: 15px;
+            }
+
+            .form-label {
+                padding-top: 30px;
+                padding-left: 30px;
+            }
+
+
+            .Forms {
+                margin-top: 00px;
+                height: 550px;
+                width: 280px;
+                font-size: 15px;
+                border-radius: 20px;
+                margin-left: -30px;
+                margin-top: 490px;
+                background-color: white;
+                border: 2px solid whitesmoke;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+            }
+
+            .sendMessage:hover {
+                background-color: orangered;
+                border: orangered;
+            }
+
+            .sendMessage {
+                background: black;
+                color: aliceblue;
+                border-radius: 100px;
+                padding-top: 10px;
+                padding-bottom: 10px;
+                padding-left: 10px;
+                padding-right: 10px;
+                margin-top: 30px;
+                margin-left: 30px;
+                width: 50%;
+                font-size: 15px;
+
+            }
+
+            .mailcont {
+                display: flex;
+                gap: 10px;
+                margin-left: -100px;
+            }
+
+            .emco {
+                height: 30px;
+                width: 30px;
+            }
+
+            .conmail {
+                height: 60px;
+                width: 170px;
+                margin-top: -80px;
+                padding-left: 1px;
+                padding-right: 1px;
+                border-radius: 15px;
+                justify-content: center;
+                padding-top: 10px;
+                font-size: 15px;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+            }
+
+            .foot {
+                background: 35px black;
+                color: aliceblue;
+                text-align: center;
+                font-size: 15px;
+                margin-top: 90px;
+                padding: 10px 10px 10px 10px;
+            }
+
+            .file {
+                height: 70px;
+                width: 70px;
+                border-radius: 50%;
+                background-color: orangered;
+                text-align: center;
+                align-content: center;
+                position: relative;
+                top: -25px;
+                left: px;
+            }
+
+
+
+            .fa-file-signature {
+                color: white;
+                font-size: 40px;
+                margin-left: 10px;
+            }
+
+
+        }
+
+        @media(max-width:426px) {
+            .header {
+                display: none;
+            }
+
+            .vee {
+                display: none;
+            }
+
+
+            .main {
+                display: none;
+            }
+
+            .carousel-item {
+                display: none;
+            }
+
+
+            .nav {
+                display: none;
+                margin-left: 0px;
+            }
+
+            .fa-calendar {
+
+                border-bottom: 1px solid red;
+                height: 20px;
+                width: 20px;
+                border-radius: 50%;
+                background-color: red;
+                /* color: white; */
+                padding: 10px;
+                gap: 10px;
+                padding-right: 0px;
+
+
+            }
+
+
+            .cal {
+                display: none;
+
+
+            }
+
+
+            .toro {
+                border: 2px solid rgb(6, 6, 6);
+                color: rgb(253, 251, 251);
+                border-radius: 1px;
+                width: 30px;
+                font-size: 20px;
+                height: 40px;
+                border: 2px solid rgb(3, 3, 3);
+                background-color: rgb(0, 0, 0);
+                margin-left: 75px;
+                width: 140px;
+                height: 30px;
+
+            }
+
+            .mulibanners {
+                display: none;
+            }
+
+            .bnr1 {
+                margin-left: 70px;
+                text-align: left;
+                margin-bottom: 00px;
+                font-size: 40px;
+            }
+
+            .feaimg {
+                margin-left: 40px;
+            }
+
+            .feahead {
+
+                font-size: 30px;
+                color: orangered;
+                margin-left: 30px;
+            }
+
+            .bestac {
+                font-size: 45px;
+                margin-left: 30px;
+            }
+
+            .acc {
+                margin-top: 20px;
+                width: 380px;
+                margin-left: 45px;
+            }
+
+            .accordion-button {
+                /* display: flex; */
+                font-size: 15px;
+
+            }
+
+            .accordion-header {
+                width: 100%;
+                justify-content: center;
+
+            }
+
+            .accordion-button:hover {
+                color: orangered;
+            }
+
+            .accordion {
+                width: 90%;
+                /* background: rgb(46, 28, 9); */
+                font-size: 15px;
+
+            }
+
+            .ii {
+                width: 90%;
+                height: 90%;
+                padding-left: 10px;
+                padding-top: 10px;
+
+            }
+
+            .info_icon {
+                width: 95%;
+                border: 1px solid white;
+                padding-bottom: px;
+            }
+
+            .i_info {
+                margin-top: 50px;
+                height: 70%;
+                width: 420px;
+                padding: px;
+                font-size: 20px;
+                border-radius: 8px;
+                margin-left: px;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+            }
+
+            .bimg {
+                display: none;
+            }
+
+
+            .number {
+                margin-top: 0px;
+                height: 60px;
+                width: 30%;
+                background-color: rgb(230, 191, 191);
+                display: flex;
+                justify-content: space-between;
+                justify-content: center;
+                border-radius: 10px;
+                color: orangered;
+                text-align: center;
+                padding-top: 10px;
+                padding-right: 10px;
+
+
+            }
+
+            .num {
+                margin-top: 0px;
+                display: flex;
+                justify-content: center;
+                gap: 20px;
+            }
+
+            .write {
+                color: black;
+                padding-left: 8px;
+                font-size: 12px;
+
+            }
+
+            .dot {
+                position: relative;
+                height: 20px;
+                width: 20px;
+                border-radius: 50%;
+                background: orangered;
+                top: -18px;
+                left: 110px;
+            }
+
+            .nuuu {
+                font-size: 25px;
+                padding-right: px;
+            }
+
+            .video {
+                color: orangered;
+                padding-top: 0px;
+                font-size: 20px;
+                margin-left: 20px;
+                margin-top: 40px;
+            }
+
+            #video-play {
+                position: relative;
+                top: -120px;
+                left: 180px;
+                color: orangered;
+                border: 2px solid orangered;
+                height: 50px;
+                width: 50px;
+                margin-top: 00px;
+                border-radius: 50%;
+                background-color: whitesmoke;
+                text-align: center;
+                align-content: center;
+                box-shadow: 0 0 20px 5px tomato;
+                z-index: 999;
+            }
+
+
+            .getclosre {
+                margin-left: 25px;
+            }
+
+            .vidimg {
+                width: 100%;
+
+            }
+
+            .bestdeal {
+                background-color: whitesmoke;
+                margin-top: 70px;
+                height: 900px;
+            }
+
+            .bestd {
+                color: orangered;
+                margin-top: 30px;
+                margin-left: 20px;
+                font-size: 20px;
+            }
+
+            .find {
+                margin-left: 20px;
+                font-size: 35px;
+            }
+
+            .but {
+                background: black;
+                color: white;
+                width: 100px;
+                border-radius: 10px;
+                padding-right: px;
+                padding-left: px;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                margin: 1px;
+                margin-left: 30px;
+                margin-top: -40px;
+                margin-right: px;
+                font-size: 15px;
+            }
+
+            .but:hover {
+                background: orangered;
+                border: orangered;
+            }
+
+
+            .button {
+                margin-top: 0px;
+                display: flex;
+                gap: 3px;
+            }
+
+            .sideslide {
+                margin-top: 40px;
+                margin-left: 30px;
+                height: 300px;
+                width: 86%;
+                border-radius: 10px;
+                border: 1px solid #f8f4f4;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+                padding: 10px;
+            }
+
+
+            .style {
+                color: black;
+                padding-left: 90px;
+                margin-top: px;
+                font-size: 20px;
+            }
+
+            .slide {
+                color: gray;
+                padding-top: 10px;
+                padding-bottom: px;
+                font-size: 20px;
+            }
+
+            /* .sideslidess {
+                /* margin-top: 50px;
+                display: flex;
+                gap: px;
+                height: 400px;
+            } */
+            */ .prope {
+                margin-top: 400px;
+                color: rgb(255, 17, 0);
+                align-content: center;
+                margin-left: 00px;
+                font-size: 15px;
+            }
+
+
+            .extrainfo {
+                margin-top: 30px;
+                margin-left: 30px;
+                width: 400px;
+                font-size: 20px;
+            }
+
+            .prope {
+                color: orangered;
+            }
+
+            .proper {
+                margin-top: 8px;
+                font-size: 30px;
+                justify-content: center;
+                margin-left: 0px;
+            }
+
+            .properties {
+
+                align-content: center;
+                margin-left: 30px;
+                margin-top: 300px;
+
+            }
+
+            .propimg {
+                margin-top: 30px;
+                margin-left: 0px;
+                width: 100%;
+                height: 110%;
+            }
+
+            .imgs {
+                height: 600px;
+                width: 400PX;
+                border: 2px solid white;
+                padding-left: 40px;
+                border-radius: 5px;
+                padding-right: 1px;
+                align-content: center;
+                background-color: whitesmoke;
+                border-radius: 20px;
+                margin-left: 0px;
+                align-items: center;
+            }
+
+            .imgbody {
+                display: grid;
+                grid-template-columns: repeat(1, 1fr);
+                justify-items: center;
+                column-gap: 70px;
+                margin-top: 50px;
+                margin-left: 5%;
+                margin-right: 15%;
+                gap: 30px;
+                row-gap: 80px;
+                margin-top: 70px;
+            }
+
+            .pic {
+                height: 35%;
+                width: 90%;
+                margin-top: 10px;
+                border-radius: 20px;
+                margin-left: px;
+
+            }
+
+            .price {
+                margin-top: 15px;
+                display: flex;
+                gap: 30px;
+                padding-left: 10px;
+                margin-left: 0px;
+                font-size: 25px;
+            }
+
+            .dprice {
+                font-size: 10px;
+            }
+
+            .infom {
+                display: flex;
+                gap: 10px;
+                padding-left: 0px;
+                font-size: 25px;
+            }
+
+            .infomn {
+                display: flex;
+                gap: 15px;
+                padding-left: 0px;
+                font-size: 25px;
+            }
+
+            .or {
+                margin-top: 20px;
+                align-content: center;
+                padding-left: 1px;
+                margin-top: px;
+                font-size: 20px;
+            }
+
+            .orr {
+                color: orangered;
+                font-size: 25px;
+            }
+
+            .schudule {
+                background-color: rgb(12, 12, 12);
+                color: white;
+                border-radius: 30px;
+                padding-left: 30px;
+                padding-right: 25px;
+                margin-left: 50px;
+                margin-top: 10px;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                font-size: 20px;
+            }
+
+            .headsb {
+                text-align: center;
+                align-content: center;
+            }
+
+            .conta {
+                color: orangered;
+                padding-top: 90px;
+                margin-left: 180px;
+                font-size: 10px;
+            }
+
+            .getin {
+                color: white;
+                margin-top: 25px;
+                margin-left: 120px;
+                font-size: 20px;
+            }
+
+            .backimg {
+                background-image: url(./assets/contact-bg\ \(1\).jpg);
+                height: 10%;
+                width: 110%;
+                margin-top: 80px;
+            }
+
+            .iframe {
+                margin-left: 40px;
+                margin-top: 90PX;
+                border-radius: 10PX;
+                margin-bottom: -180px;
+                width: 320px;
+                height: 420px;
+            }
+
+            .form-control {
+                border-radius: 25px;
+                background-color: whitesmoke;
+                border: none;
+                padding: 12px 20px;
+                padding-left: 30px;
+                padding-right: 20px;
+                margin-left: 20px;
+                margin-right: 20px;
+                width: 350px;
+                font-size: 15px;
+            }
+
+            .form-label {
+                padding-top: 30px;
+                padding-left: 30px;
+            }
+
+            .Forms {
+                display: none;
+            }
+
+            .Formss {
+
+                height: 550px;
+                width: 390px;
+                font-size: 15px;
+                border-radius: 20px;
+                margin-left: 20px;
+                margin-top: 200px;
+                background-color: white;
+                border: 2px solid whitesmoke;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+            }
+
+            .sendMessage:hover {
+                background-color: orangered;
+                border: orangered;
+            }
+
+            .sendMessage {
+                background: black;
+                color: aliceblue;
+                border-radius: 100px;
+                padding-top: 10px;
+                padding-bottom: 10px;
+                padding-left: 10px;
+                padding-right: 10px;
+                margin-top: 30px;
+                margin-left: 30px;
+                width: 50%;
+                font-size: 15px;
+
+            }
+
+            .mailcont {
+                display: flex;
+                gap: 10px;
+                margin-left: -120px;
+            }
+
+            .emco {
+                height: 30px;
+                width: 30px;
+            }
+
+            .conmail {
+                height: 60px;
+                width: 170px;
+                margin-top: 30px;
+                padding-left: 1px;
+                padding-right: 1px;
+                border-radius: 15px;
+                justify-content: center;
+                padding-top: 10px;
+                font-size: 15px;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+            }
+
+            .foot {
+                background: 35px black;
+                color: aliceblue;
+                text-align: center;
+                font-size: 13px;
+                margin-top: 30px;
+                padding: 10px 10px 10px 10px;
+            }
+
+            .scheduleee {
+                background-color: black;
+                color: orangered;
+                width: 200px;
+                height: 40px;
+
+                margin-right: 1200px;
+                border-bottom-left-radius: 100px;
+                border-bottom-right-radius: 100px;
+                border-top-right-radius: 100px;
+                border-top-left-radius: 100px;
+                padding-bottom: 20px;
+                padding-right: 20px;
+                padding-bottom: 20px;
+                align-content: center;
+                text-align: center;
+            }
+
+            #calender {
+                border: 1px solid orangered;
+                border-radius: 50%;
+                height: 35px;
+                width: 35px;
+                align-content: center;
+                text-align: center;
+                background-color: orangered;
+                margin-left: 9px;
+                padding-right: 20px;
+                position: relative;
+                top: px;
+                left: -26px;
+            }
+
+
+            .file {
+                height: 70px;
+                width: 70px;
+                border-radius: 50%;
+                background-color: orangered;
+                text-align: center;
+                align-content: center;
+                position: relative;
+                top: -25px;
+                left: px;
+            }
+
+
+
+            .fa-file-signature {
+                color: white;
+                font-size: 40px;
+                margin-left: 10px;
+            }
+
+        }
+    </style>
+</head>
+
+<body style="overflow-x: hidden;">
+    <!-- Main Header -->
+    <section class="header">
+        <div class="i">
+            <i class="fa-solid fa-envelope"></i> info@company.com
+            <i class="fa-notdog-duo fa-solid fa-map"></i> sunny isles Beach, FL 33160
+        </div>
+        <div class="icons">
+            <span> <i class="fa-brands fa-facebook"></i></span>
+            <span> <i class="fa-brands fa-twitter"></i></span>
+            <span> <i class="fa-brands fa-linkedin"></i></span>
+            <span><i class="fa-brands fa-instagram"></i></span>
+        </div>
+    </section>
+    <!-- Header -->
+    <section class="main">
+        <h3 class="vee" style="margin-left: 40px; margin-top: 40px;"><b>VILLA</b></h3>
+        <div class="nav">
+            <nav>
+                <ul type="none">
+                    <li><a href="./Home.html">Home</a></li>
+                    <li><a href="./property.html">Properties</a></li>
+                    <li><a href="./propertydetails.html">Property Details</a></li>
+                    <li><a href="./contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+        <span class="cal"> <i class="fa-solid fa-calendar"></i> Schedule a visit</span>
+        </div>
+    </section>
+    <section class="toggle">
+        <nav class="navbar navbar-expand-lg bg-white">
+            <div class="container-fluid">
+                <a class="navbar-brand brand" href="#">
+                    <h3><b>VILLA</b></h3>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="./Home.html"><b>Home</b></a></li>
+                        <li class="nav-item"><a class="nav-link" href="./property.html"><b>Properties</b></a></li>
+                        <li class="nav-item"><a class="nav-link" href="./propertydetails.html"><b>Property
+                                    Details</b></a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="./contact.html"><b>Contact us</b></a></li>
+                        <div class="headsb"><button class="scheduleee"><i class="fa-solid fa-calendar"
+                                    style="color: white;" id="calender"></i>schedule a visit</button></div>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        </div>
+    </section>
+    <!-- Banner -->
+    <section class="mulibanners">
+        <div id="carouselExampleCaptions" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="./assets/banner-01.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <p class="toro">
+                            Toronta,<span style="color:orangered"> Canada</span></p>
+                        <p class="bnr">
+                        <h1 class="bnr1" style="font-weight: 40px;"><b>HURRAY!</b><br>
+                            <b>GET THE BEST </b><br>
+                            <b>VILLA FOR YOU</b>
+                        </h1>
+                        </p>
+                    </div>
+                </div>
+                <!-- <div class="get">
+                    <h1 class="bnr1" style="font-weight: 40px;"><b>HURRAY!</b><br>
+                            <b>GET THE BEST </b><br>
+                            <b>VILLA FOR YOU</b>
+                        </h1>
+                </div> -->
+                <div class="carousel-item">
+                    <img src="./assets/banner-02.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <p
+                            style="border:2px solid white; background-color: white; color:black; width:120px;height: 30px;">
+                            toronta <span style="color:orange"> canada</span></p>
+                        <p class="bnr">
+                        <h1 class="bnr1">HURRAY! <br>
+                            GET THE BEST <br>
+                            VILLA FOR BEST
+                        </h1>
+                        </p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="./assets/banner-03.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <p
+                            style="border:2px solid white; background-color: white; color:black; width:120px;height: 30px;">
+                            toronta <span style="color:orange"> canada</span></p>
+                        <p class="bnr">
+                        <h1 class="bnr1">HURRAY! <br>
+                            GET THE BEST <br>
+                            VILLA FOR BEST
+                        </h1>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+    <section class="hgv">
+        <div>
+            <p class="toro">toronta,<span style="color:orangered">canada</span></p>
+            <p class="bnr">
+            <h1 class="bnr1">HURRAY! <br>
+                GET THE BEST <br>
+                VILLA FOR BEST
+            </h1>
+            </p>
+        </div>
+    </section>
+    <!-- featured section -->
+    <section class="fea">
+        <div class="f">
+            <div class="featured">
+                <div>
+                    <img class="feaimg" src="./assets/featured (1).jpg" alt="">
+                    <div class="file">
+                        <span><i class="fa-solid fa-file-signature"></i></span>
+                    </div>
+                </div>
+                </i>
+                </i>
+            </div>
+            <div class="acc">
+                <div class="text">
+                    <h5 class="feahead">|FEATURED</h5>
+                    <h1 class="bestac"><b>Best Appartment</b><br><b>&Sea View </b></h1>
+                    <div class="accordion" id="accordionExample">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                    Best useful links?
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <strong>This is the second item’s accordion body.</strong>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                        How does this work?
+                                    </button>
+                                </h2>
+                                <div id="collapseTwo" class="accordion-collapse collapse"
+                                    data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <strong>This is the second item’s accordion body.</strong>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseThree" aria-expanded="false"
+                                        aria-controls="collapseThree">
+                                        Why is villa Agency the best?
+                                    </button>
+                                </h2>
+                                <div id="collapseThree" class="accordion-collapse collapse"
+                                    data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <strong>This is the third item’s accordion body.</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="i_info">
+                <div class="info_icon">
+                    <div class="d-flex">
+                        <div>
+                            <img class="ii" src="./assets/info-icon-01.png" alt="">
+                        </div>
+                        <div>
+                            <span style="margin-left:30px;"><strong>250 m2</strong><br><span
+                                    style="margin-left: 30px; color: grey;">Total Flate Space</span></span>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="d-flex">
+                        <div>
+                            <img class="ii" src="./assets/info-icon-02.png" alt="">
+                        </div>
+                        <div>
+                            <span style="margin-left:30px;"><strong>Contract</strong><br><span
+                                    style="margin-left: 30px; color: grey;"> Contract Ready</span></span>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="d-flex">
+                        <div>
+                            <img class="ii" src="./assets/info-icon-03.png" alt="">
+                        </div>
+                        <div>
+                            <span style="margin-left:30px;"> <strong>Payment</strong><br><span
+                                    style="margin-left: 30px; color: grey;">Payment Process</span></span>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="d-flex">
+                        <div>
+                            <img class="ii" src="./assets/info-icon-04.png" alt="">
+                        </div>
+                        <div>
+                            <span style="margin-left:30px;"> <strong>Safety</strong><br><span
+                                    style="margin-left: 30px; color: grey;">24/7 Under Control</span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+
+    </section>
+    <!-- video -->
+    <section class="videos">
+        <div class="bimg" style="background-image: url(./assets/video-bg.jpg); height:550px;width:100%;">
+            <div class="video">|video View</div>
+            <h1 class="getclosre"><b>Get Closre View&</b> <br><b>Different Feeling</b></h1>
+            <img class="vidimg" src="./assets/video-frame.jpg" alt="">
+
+        </div>
+        <div class="weeee">
+            <div class="video">|video View</div>
+            <h1 class="getclosre"><b>Get Closre View&</b> <br><b>Different Feeling</b></h1>
+            <div id="imgbanner">
+                <img class="vidimg" src="./assets/video-frame.jpg" alt="">
+                <!-- <i class="fa-solid fa-play" id="video-play"></i> -->
+            </div>
+        </div>
+        <!-- <div id="imgbanner" class="d-none d-md-block">
+        <i class="fa-solid fa-play" id="video-play"></i>
+      </div> -->
+        <div id="imgbanner">
+            <i class="fa-solid fa-play" id="video-play"></i>
+        </div>
+
+
+        <div class="num ">
+            <div class="number">
+                <div class="dot">
+                </div>
+                <h1 class="nuuu"><b>34</b></h1>
+                <p class="write"><b>buildings <br>Finished now</b></p>
+            </div>
+            <div class="number">
+                <div class="dot">
+                </div>
+                <h1 class="nuuu"> <b>12</b></h1>
+                <p class="write"><b>Years<br>Experience</b></p>
+            </div>
+            <div class="number">
+                <div class="dot">
+                </div>
+                <h1 class="nuuu"> <b>24</b></h1>
+                <p class="write"><b>Awwards<br>Won 2023</b></p>
+            </div>
+        </div>
+    </section>
+    <!-- BEST DEAL HEADE -->
+    <section class="bestdeal">
+        <div class="best ">
+            <div>
+                <p class="bestd">|BEST DEAL</p>
+                <h2 class="find"><B>Find Your Best Deal <br>Right Now!</B></h2>
+            </div>
+            <div>
+                <div class="button">
+                    <button class="but">Appartment</button>
+                    <button class="but">Villa House</button>
+                    <button class="but">Penthouse</button>
+                </div>
+
+            </div>
+        </div>
+        <section class="sideslidess">
+            <div class="sideslide">
+                <div>
+                    <div>
+                        <span class="slide"> Total Flat space <b class="style">185m2</b></span>
+                        <hr>
+                        <span class="slide">Floor number<b class="style">26th</b></span>
+                        <hr>
+                        <span class="slide">Number of rooms<b class="style"> 4</b></span>
+                        <hr>
+                        <span class="slide">Parking Avaliable<b class="style">YES</b></span>
+                        <hr>
+                        <span class="slide">Payment Process<b class="style">Bank</b></span>
+                    </div>
+                </div>
+            </div>
+            <div class="prop">
+                <img class="propimg" src="./assets/deal-01.jpg" alt="">
+            </div>
+            <div class="extrainfo">
+                <b>Extra info About Property</b>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quibusdam perspiciatis officiis quia.
+                    Aspernatur, amet. <br> Culpa obcaecati laudantium cupiditate natus repellendus vel nostrum, fuga
+                    dignissimos
+                    sint itaque deserunt voluptas debitis alias!</p>
+                <span class="cal"
+                    style="padding-top: 7px; padding-bottom: 10px; padding-right: 10 px; color: aliceblue;">
+                    <i class="fa-solid fa-calendar" style="margin-top: 80px;"></i>Schedule a visit</span>
+            </div>
+            </div>
+        </section>
+    </section>
+    <!-- PROPERTIES SEC -->
+    <section>
+        <div class="properties">
+            <div class="prope">
+                <p><b>|PROPERTIES</b></p>
+            </div>
+            <div>
+                <h2 class="proper"><b>We Provide The Best<br></b></h2>
+                <h2 class="proper"><b style="margin-left: 30px;"> Property You Like</b></h2>
+            </div>
+        </div>
+    </section>
+    <!-- PRODUCTS -->
+    <section class="imgbody">
+        <div class="imgs">
+            <img class="pic" src="./assets/property-01.jpg" alt="">
+            <div class="price">
+                <button
+                    style="background-color: rgb(244, 198, 181); border-radius: 5px; border: rgb(244, 198, 181);">Luxury
+                    Villa</button>
+                <h6 class="orr"><b>$2.264.000</b></h6>
+            </div>
+            <p class="or"><b>18 New Street Miami,OR
+                    97219</b></p>
+            <div class="infom">
+                <p style="color: grey;">Bedrooms: <b style="color: black;">8</b></p>
+                <p style="color: grey; ">Bathrooms: <b style="color: black;">8 </b></p>
+            </div>
+            <div class="infomn">
+                <p style="color: grey;">Area: <b style="color: black;">545m2</b></p>
+                <p style="color: grey;">Floor: <b style="color: black;">3</b></p>
+                <p style="color: grey;">Parking: <b style="color: black;">6 Spots</b></p>
+            </div>
+            <hr>
+            <button class="schudule">Schudule
+                a Visit</button>
+        </div>
+        <div class="imgs">
+            <img class="pic" src="./assets/property-02.jpg" alt="">
+            <div class="price">
+                <button
+                    style="background-color: rgb(244, 198, 181); border-radius: 5px; border: rgb(244, 198, 181);">Luxury
+                    Villa</button>
+                <h6 class="orr"><b>$1.180.000</b></h6>
+            </div>
+            <p class="or"><b>54 Mid Street Florida, OR 27001
+                </b></p>
+            <div class="infom">
+                <p style="color: grey;">Bedrooms: <b style="color: black;">6</b></p>
+                <p style="color: grey; ">Bathrooms: <b style="color: black;">5 </b></p>
+            </div>
+            <div class="infomn">
+                <p style="color: grey;">Area: <b style="color: black;">450m2</b></p>
+                <p style="color: grey;">Floor: <b style="color: black;">3</b></p>
+                <p style="color: grey;">Parking: <b style="color: black;">8 Spots</b></p>
+            </div>
+            <hr>
+            <button class="schudule">Schudule
+                a Visit</button>
+        </div>
+        <div class="imgs">
+            <img class="pic" src="./assets/property-03.jpg" alt="">
+            <div class="price">
+                <button
+                    style="background-color: rgb(244, 198, 181); border-radius: 5px; border: rgb(244, 198, 181);">Luxury
+                    Villa</button>
+                <h6 class="orr"><b>$1.460.000</b></h6>
+            </div>
+            <p class="or"><b>26 Old Street Miami,OR
+                    38540</b></p>
+            <div class="infom">
+                <p style="color: grey;">Bedrooms: <b style="color: black;">5</b></p>
+                <p style="color: grey; ">Bathrooms: <b style="color: black;">4</b></p>
+                <p style="color: grey;">Area: <b style="color: black;">225m2</b></p>
+            </div>
+            <div class="infomn">
+
+                <p style="color: grey;">Floor: <b style="color: black;">3</b></p>
+                <p style="color: grey;">Parking: <b style="color: black;">10Spots</b></p>
+            </div>
+            <hr>
+            <button class="schudule">Schudule
+                a Visit</button>
+        </div>
+        <div class="imgs">
+            <img class="pic" src="./assets/property-04.jpg" alt="">
+            <div class="price">
+                <button
+                    style="background-color: rgb(244, 198, 181); border-radius: 5px; border: rgb(244, 198, 181);">Apartment
+                </button>
+                <h6 class="orr"><b>$584.500</b></h6>
+            </div>
+            <p class="or"><b>12 New Street Miami,OR
+                    12650</b></p>
+            <div class="infom">
+                <p style="color: grey;">Bedrooms: <b style="color: black;">4</b></p>
+                <p style="color: grey; ">Bathrooms: <b style="color: black;">3</b></p>
+                <p style="color: grey;">Area: <b style="color: black;">125m2</b></p>
+            </div>
+            <div class="infomn">
+
+                <p style="color: grey;">Floor: <b style="color: black;">25th</b></p>
+                <p style="color: grey;">Parking: <b style="color: black;">2 cars</b></p>
+            </div>
+            <hr>
+            <button class="schudule">Schudule
+                a Visit</button>
+        </div>
+        <div class="imgs">
+            <img class="pic" src="./assets/property-05.jpg" alt="">
+            <div class="price">
+                <button
+                    style="background-color: rgb(244, 198, 181); border-radius: 5px; border: rgb(244, 198, 181);">Penthouse
+                </button>
+                <h6 class="orr"><b>$925.600</b></h6>
+            </div>
+            <p class="or"><b>34 Beach Street Miami,OR
+                    42680</b></p>
+            <div class="infom">
+                <p style="color: grey;">Bedrooms: <b style="color: black;">4</b></p>
+                <p style="color: grey; ">Bathrooms: <b style="color: black;">4</b></p>
+                <p style="color: grey;">Area: <b style="color: black;">180m2</b></p>
+
+            </div>
+            <div class="infomn">
+
+                <p style="color: grey;">Floor: <b style="color: black;">33th</b></p>
+                <p style="color: grey;">Parking: <b style="color: black;">2 cars</b></p>
+            </div>
+            <hr>
+            <button class="schudule">Schudule
+                a Visit</button>
+        </div>
+        <div class="imgs">
+            <img class="pic" src="./assets/property-06.jpg" alt="">
+            <div class="price">
+                <button
+                    style="background-color: rgb(244, 198, 181); border-radius: 5px; border: rgb(244, 198, 181);">Modern
+                    Condo
+                </button>
+                <h6 class="orr"><b>$450.000</b></h6>
+            </div>
+            <p class="or"><b>22 New Street Portland,OR
+                    16540</b></p>
+            <div class="infom">
+                <p style="color: grey;">Bedrooms: <b style="color: black;">3</b></p>
+                <p style="color: grey; ">Bathrooms: <b style="color: black;">2 </b></p>
+                <p style="color: grey;">Area: <b style="color: black;">165m2</b></p>
+            </div>
+            <div class="infomn">
+
+                <p style="color: grey;">Floor: <b style="color: black;">26th</b></p>
+                <p style="color: grey;">Parking: <b style="color: black;">3 cars</b></p>
+            </div>
+            <hr>
+            <button class="schudule">Schudule
+                a Visit</button>
+        </div>
+    </section>
+    <!-- map -->
+    <section class="container-fluid d-flex">
+        <section class="con">
+            <section class="map">
+                <div class="backimg">
+                    <div class="conta">|CONTACT US</div>
+                    <h1 class="getin"><b>Get In Touch With<br><span style="margin-left: 50px;"> Our Agents</span></b>
+                    </h1>
+                    <iframe class="iframe"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d157113.6446501505!2d78.52234584927965!3d17.476485862569103!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb978a6e1a939b%3A0xcb5a69e4aaf113fb!2sCharminar!5e0!3m2!1sen!2sin!4v1762873184030!5m2!1sen!2sin"
+                        style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </section>
+        </section>
+
+        <!-- form -->
+        <div class="Forms">
+            <div class="fm">
+                <label for="name" class="form-label" style="color: gray;">FullName</label>
+                <input type="text" class=" form-control" id="fname" placeholder="Your Name...">
+            </div>
+            <div class="fm">
+                <label for="email" class="form-label" style="color: gray;">Email Address</label>
+                <input type="email" class=" form-control" id="email" placeholder="Your E-mail...">
+            </div>
+            <div class="fm">
+                <label for="Subject" class="form-label" name="Subject" style="color: rgb(50, 49, 49);">Subject</label>
+                <input type="Subject" class=" form-control" id="Subject" placeholder="Subject...">
+            </div>
+            <div class="fm">
+                <label for="Message" class="form-label" name="Message" style="color: rgb(86, 82, 82);">Message</label>
+                <textarea type="Message" class=" form-control" id="Message" placeholder="Your Message"></textarea>
+            </div>
+            <div>
+                <button class="sendMessage">Send
+                    Message</button>
+            </div>
+        </div>
+    </section>
+    <div class="Formss">
+        <div class="fm">
+            <label for="name" class="form-label" style="color: gray;">FullName</label>
+            <input type="text" class=" form-control" id="fname" placeholder="Your Name...">
+        </div>
+        <div class="fm">
+            <label for="email" class="form-label" style="color: gray;">Email Address</label>
+            <input type="email" class=" form-control" id="email" placeholder="Your E-mail...">
+        </div>
+        <div class="fm">
+            <label for="Subject" class="form-label" name="Subject" style="color: rgb(50, 49, 49);">Subject</label>
+            <input type="Subject" class=" form-control" id="Subject" placeholder="Subject...">
+        </div>
+        <div class="fm">
+            <label for="Message" class="form-label" name="Message" style="color: rgb(86, 82, 82);">Message</label>
+            <textarea type="Message" class=" form-control" id="Message" placeholder="Your Message"></textarea>
+        </div>
+        <div>
+            <button class="sendMessage">Send
+                Message</button>
+        </div>
+    </div>
+    </section>
+    <div class="mailcont">
+        <div class="conmail d-flex" style="margin-left: 160px;">
+            <div>
+                <img class="emco" src="./assets/phone-icon.png" alt="">
+            </div>
+            <div>
+                <p style="padding-left: 20px;"><b>010-020-0340</b> <br><span style="color: grey;">phone Number</span>
+                </p>
+            </div>
+        </div>
+        <div class="conmail d-flex">
+            <div>
+                <img class="emco" src="./assets/email-icon.png" alt="">
+            </div>
+            <div>
+                <p style="padding-left: 20px;"><b>info@villa.co</b> <br><span style="color: grey;">business Email</span>
+                </p>
+            </div>
+        </div>
+    </div>
+    <p class="foot">
+        Copyright &copy; Villa A gency Co.,ltd,All rights reserved.Design:Divya</p>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

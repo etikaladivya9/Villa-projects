@@ -1,0 +1,1992 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>PROPERTY DETAILS</title>
+    <style>
+        @media(min-width:1441px) and (max-width:2560px) {
+            .header {
+                position: sticky;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 10px 10px;
+                background-color: white;
+                border-bottom: 1px solid #f0eaea;
+                color: gray;
+                font-size: 30px;
+
+            }
+
+            .banner-content {
+                display: none;
+            }
+
+            .fa-envelope {
+                color: red;
+                margin-left: 10px;
+                padding: 4px;
+
+            }
+
+            .fa-map {
+                color: red;
+                margin-left: 20px;
+                padding: 4px;
+            }
+
+            .icons {
+                display: flex;
+                gap: 8px;
+                /* align-items:left;
+                padding-left:900px; */
+
+
+            }
+
+            .fa-facebook:hover {
+                background: red;
+            }
+
+            .fa-twitter:hover {
+                background: red;
+            }
+
+            .fa-instagram:hover {
+                background: red;
+            }
+
+            .fa-linkedin:hover {
+                background: red;
+
+            }
+
+            .fa-brands {
+                width: 45px;
+                height: 45px;
+                background-color: gainsboro;
+                border-radius: 50%;
+                align-content: center;
+                justify-content: center;
+                padding: 8px;
+                font-size: 30px;
+            }
+
+            .nav ul li a:hover {
+                color: red;
+            }
+
+            .villa {
+                margin-left: 40px;
+                margin-top: 40px;
+                font-size: 40px;
+            }
+
+            .nav ul li a {
+                text-decoration: none;
+                color: black;
+                font-size: 30px;
+            }
+
+            .main {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 5px;
+            }
+
+            .nav {
+                margin-left: 950px;
+
+            }
+
+            ul {
+                margin-top: 40px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding-left: 10px;
+                font-weight: bold;
+                gap: 80px;
+                font-size: 15px;
+                margin-top: 40px;
+
+            }
+
+            .fa-calendar {
+                border-bottom: 1px solid red;
+                height: 50px;
+                width: 50px;
+                border-radius: 50%;
+                background-color: red;
+                color: white;
+                padding: 10px;
+                gap: 20px;
+                padding-right: 30px;
+                font-size: 25px;
+
+
+            }
+
+            .cal {
+                font-size: 25px;
+                font-weight: bold;
+                background-color: black;
+                color: red;
+                padding-left: 0px;
+                border-radius: 80px;
+                align-content: center;
+                margin-left: 100px;
+            }
+
+            .navbar {
+                display: none;
+            }
+
+            .banner {
+                background-image: url('./assets/page-heading-bg.jpg');
+                background-size: cover;
+                background-position: center;
+                height: 550px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: white;
+                text-align: center;
+                position: relative;
+            }
+
+            .home {
+                border: 2px solid white;
+                color: black;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                background-color: white;
+                font-size: 20px;
+                width: 200px;
+                margin-left: 48px;
+            }
+
+            .single {
+                font-size: 60px;
+            }
+
+            .info_icon {
+                height: 100%;
+                width: 100%;
+                border: 1px solid white;
+                padding-top: 80px;
+                padding-left: 50px;
+                padding-bottom: 80px;
+            }
+
+            .aaa {
+                padding-top: 30px;
+                padding-bottom: 50px;
+                font-size: 45px;
+            }
+
+            .bbb {
+                height: 100px;
+            }
+
+            .ccc {
+                margin-left: -450px;
+            }
+
+            .i_info {
+                height: 1100px;
+                width: 750px;
+                padding: 20px;
+                border-radius: 10px;
+                margin-left: 480px;
+
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+            }
+
+            .imgg {
+
+                width: 1400px;
+                height: 100%;
+                margin-left: 180px;
+            }
+
+
+            .topbody {
+                margin-top: 80px;
+                display: flex;
+                gap: 80px;
+            }
+
+            .con {
+                margin-top: 70px;
+            }
+
+            .content {
+                margin-left: 180px;
+            }
+
+            .heading {
+                margin-top: 10px;
+                font-size: 50px;
+            }
+
+            .app {
+                background-color: rgb(214, 145, 145);
+                border: rgb(214, 145, 145);
+
+                border-radius: 5px;
+                padding-top: 10px;
+                padding-bottom: 10px;
+                font-size: 32px;
+            }
+
+            .pera {
+                width: 1400px;
+                background-color: whitesmoke;
+                font-size: 30px;
+            }
+
+            .dropdown {
+                width: 1400px;
+                background-color: whitesmoke;
+
+            }
+
+            .accordion-button {
+                display: flex;
+                justify-content: space-between;
+                justify-content: left;
+                font-size: 35px;
+            }
+
+            .accordion-header {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .accordion-button:hover {
+                color: red;
+
+            }
+
+            .accordion {
+                background: rgb(46, 28, 9);
+                font-size: 35px;
+            }
+
+            .bestdeal {
+                background-color: whitesmoke;
+                margin-top: 80px;
+
+            }
+
+            .but {
+                background: black;
+                color: white;
+                width: 190px;
+                border-radius: 5px;
+                margin-right: 10px;
+                padding: px;
+                padding-left: px;
+                padding-right: px;
+                padding-left: px;
+                padding-top: 6px;
+                padding-bottom: 6px;
+                margin: 10px;
+                font-size: 30px;
+                margin-right: 30px;
+            }
+
+            .button {
+                margin-top: 130px;
+
+            }
+
+            .but:hover {
+                background: orangered;
+                border: orangered;
+            }
+
+            .best {
+                display: flex;
+                gap: 1000px;
+                margin-top: 20px;
+                padding-top: 10px;
+            }
+
+            .bestd {
+                color: orangered;
+                margin-top: 50px;
+                margin-left: 50px;
+                font-size: 30px;
+            }
+
+            .find {
+                margin-left: 50px;
+                color: black;
+                font-size: 60px;
+            }
+
+            .dealimg {
+                width: 130%;
+
+            }
+
+
+            .button {
+                margin-top: 130px;
+
+            }
+
+            .sideslide {
+                margin-left: 50px;
+                height: 500px;
+                width: 25%;
+                border-radius: 10px;
+                border: 1px solid #f8f4f4;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+                padding: 45px;
+                font-size: 35px;
+
+            }
+
+            .style {
+                color: black;
+                padding-left: 80px;
+                margin-top: 20px;
+            }
+
+            .slide {
+                color: gray;
+                padding-top: 25px;
+                padding-bottom: 25px;
+            }
+
+            .sideslidess {
+                margin-top: 30px;
+                display: flex;
+                gap: 80px;
+                height: 500px;
+            }
+
+            .extra {
+                margin-left: 20px;
+                width: 850px;
+                font-size: 35px;
+                margin-left: 150px;
+            }
+
+            .cal {
+                margin-left: 300px;
+                padding-top: 7px;
+                padding-bottom: 10px;
+                padding-right: 10 px;
+                color: aliceblue;
+            }
+
+            .foot {
+                background: 15px black;
+                color: aliceblue;
+                text-align: center;
+                margin-top: 80px;
+                font-size: 30px;
+                padding: 20px 20px 20px 20px;
+            }
+
+        }
+
+        @media (min-width:1025px) and (max-width:1440px) {
+            .header {
+                position: sticky;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 10px 10px;
+                background-color: white;
+                border-bottom: 1px solid #f0eaea;
+                color: gray;
+            }
+
+            .banner-content {
+                display: none;
+            }
+
+            .fa-envelope {
+                color: red;
+                margin-left: 10px;
+                padding: 4px;
+
+            }
+
+            .fa-map {
+                color: red;
+                margin-left: 20px;
+                padding: 4px;
+            }
+
+            .icons {
+                display: flex;
+                gap: 8px;
+
+            }
+
+            .fa-facebook:hover {
+                background: red;
+            }
+
+            .fa-twitter:hover {
+                background: red;
+            }
+
+            .fa-instagram:hover {
+                background: red;
+            }
+
+            .fa-linkedin:hover {
+                background: red;
+
+            }
+
+            .fa-brands {
+                width: 25px;
+                height: 25px;
+                background-color: gainsboro;
+                border-radius: 50%;
+                align-content: center;
+                justify-content: center;
+                padding: 4px;
+            }
+
+            .nav ul li a:hover {
+                color: red;
+            }
+
+            .nav ul li a {
+                text-decoration: none;
+                color: black;
+            }
+
+            .main {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 5px;
+            }
+
+            .nav {
+                margin-left: 400px;
+            }
+
+            ul {
+                margin-top: 40px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding-left: px;
+                font-weight: bold;
+                gap: 50px;
+                font-size: 15px;
+                margin-top: 40px;
+
+            }
+
+            .fa-calendar {
+                border-bottom: 1px solid red;
+                height: 40px;
+                width: 40px;
+                border-radius: 50%;
+                background-color: red;
+                color: white;
+                padding: 10px;
+                gap: 20px;
+                padding-right: 30px;
+
+
+            }
+
+            .cal {
+                font-size: 18px;
+                font-weight: bold;
+                background-color: black;
+                color: red;
+                padding-left: 0px;
+                border-radius: 80px;
+                align-content: center;
+                margin-left: 0px;
+            }
+
+            .navbar {
+                display: none;
+            }
+
+            .banner {
+                background-image: url('./assets/page-heading-bg.jpg');
+                background-size: cover;
+                background-position: center;
+                height: 400px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: white;
+                text-align: center;
+                position: relative;
+            }
+
+            .info_icon {
+                height: 100%;
+                width: 100%;
+                border: 1px solid white;
+                padding-top: 50px;
+                padding-left: 20px;
+                padding-bottom: 50px;
+            }
+
+            .i_info {
+                height: 90%;
+                width: 400px;
+                padding: 10px;
+                border-radius: 8px;
+                margin-left: 180px;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+            }
+
+            .imgg {
+                /* height: 100px; */
+                width: 650px;
+                height: 90%;
+                margin-left: 120px;
+                "
+
+            }
+
+            .topbody {
+                margin-top: 80px;
+                display: flex;
+                gap: px;
+            }
+
+            .content {
+                margin-left: 100px;
+            }
+
+            .con {
+                margin-top: 70px;
+            }
+
+            .content {
+                margin-left: 120px;
+            }
+
+            .heading {
+                margin-top: 10px;
+                font-size: 30px;
+            }
+
+            .app {
+                background-color: rgb(214, 145, 145);
+                border: rgb(214, 145, 145);
+
+                border-radius: 5px;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                font-size: 22px;
+            }
+
+            .pera {
+                width: 950px;
+                background-color: whitesmoke;
+                font-size: 20px;
+            }
+
+            .dropdown {
+                width: 950px;
+                background-color: whitesmoke;
+
+            }
+
+            .accordion-button {
+                display: flex;
+                justify-content: space-between;
+                justify-content: left;
+                font-size: 25px;
+            }
+
+            .accordion-header {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .accordion-button:hover {
+                color: red;
+
+            }
+
+            .accordion {
+                background: rgb(46, 28, 9);
+                font-size: 25px;
+            }
+
+            .bestd {
+                color: orangered;
+                margin-top: 50px;
+                margin-left: 60px;
+                font-size: 20px;
+            }
+
+            .find {
+                margin-left: 50px;
+                color: black;
+                font-size: 30px;
+            }
+
+
+
+            .bestdeal {
+                background-color: whitesmoke;
+                margin-top: 80px;
+            }
+
+            .but {
+                background: black;
+                color: white;
+                width: 110px;
+                border-radius: 5px;
+                margin-right: 10px;
+                padding: px;
+                padding-left: px;
+                padding-right: px;
+                padding-left: px;
+                padding-top: 6px;
+                padding-bottom: 6px;
+                margin: 10px;
+                margin-right: 30px;
+            }
+
+            .but:hover {
+                background: orangered;
+                border: orangered;
+            }
+
+            .best {
+                display: flex;
+                gap: 500px;
+                margin-top: 20px;
+                padding-top: 10px;
+            }
+
+            .button {
+                margin-top: 130px;
+
+            }
+
+
+            .sideslide {
+                margin-left: 50px;
+                height: 300px;
+                width: 25%;
+                border-radius: 10px;
+                border: 1px solid #f8f4f4;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+                padding: 5px;
+                font-size: 15px;
+
+            }
+
+            .style {
+                color: black;
+                padding-left: 80px;
+                margin-top: px;
+            }
+
+            .slide {
+                color: gray;
+                padding-top: 25px;
+                padding-bottom: 5px;
+            }
+
+            .sideslidess {
+                margin-top: 30px;
+                display: flex;
+                gap: 30px;
+                height: 300px;
+            }
+
+            .dealimg {
+                width: 100%;
+                margin-left: 0px;
+            }
+
+            .extra {
+                margin-left: 20px;
+                width: 850px;
+                font-size: 15px;
+                margin-left: 10px;
+            }
+
+            .cal {
+                margin-left: 200px;
+                padding-top: 7px;
+                padding-bottom: 10px;
+                padding-right: 10 px;
+                color: aliceblue;
+            }
+
+            .foot {
+                background: 15px black;
+                color: aliceblue;
+                text-align: center;
+                margin-top: 80px;
+                font-size: 20px;
+                padding: 10px 10px 10px 10px;
+            }
+        }
+
+        @media (min-width:769px) and (max-width:1024px) {
+            .header {
+                position: sticky;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 10px 10px;
+                background-color: white;
+                border-bottom: 1px solid #f0eaea;
+                color: gray;
+                position: sticky;
+
+            }
+
+            .fa-envelope {
+                color: red;
+                margin-left: 10px;
+                padding: 4px;
+
+            }
+
+            .fa-map {
+                color: red;
+                margin-left: 20px;
+                padding: 4px;
+            }
+
+            .banner-content {
+                display: none;
+            }
+
+            .icons {
+                display: flex;
+                gap: 5px;
+
+            }
+
+            .fa-facebook {
+                margin-left: 0px;
+            }
+
+            .fa-facebook:hover {
+                background: red;
+            }
+
+            .fa-twitter:hover {
+                background: red;
+            }
+
+            .fa-instagram:hover {
+                background: red;
+            }
+
+            .fa-linkedin:hover {
+                background: red;
+
+            }
+
+            .fa-brands {
+                width: 25px;
+                height: 25px;
+                background-color: gainsboro;
+                border-radius: 50%;
+                align-content: center;
+                justify-content: center;
+                padding: 4px;
+                margin-left: px;
+            }
+
+            .nav ul li a:hover {
+                color: red;
+            }
+
+            .nav ul li a {
+                text-decoration: none;
+                color: black;
+            }
+
+            .main {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 5px;
+            }
+
+            .nav {
+                margin-left: 120px;
+            }
+
+            ul {
+                margin-top: 40px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding-left: 10px;
+                font-weight: bold;
+                gap: 50px;
+                font-size: 15px;
+                margin-top: 40px;
+
+            }
+
+            .fa-calendar {
+                border-bottom: 1px solid red;
+                height: 40px;
+                width: 40px;
+                border-radius: 50%;
+                background-color: red;
+                color: white;
+                padding: 10px;
+                gap: 20px;
+                padding-right: 30px;
+
+
+            }
+
+            .cal {
+                font-size: 18px;
+                font-weight: bold;
+                background-color: black;
+                color: red;
+                padding-left: 0px;
+                border-radius: 80px;
+                align-content: center;
+                margin-left: 100px;
+            }
+
+            .navbar {
+                display: none;
+            }
+
+            .banner {
+                background-image: url('./assets/page-heading-bg.jpg');
+                background-size: cover;
+                background-position: center;
+                height: 400px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: white;
+                text-align: center;
+                position: relative;
+            }
+
+            .info_icon {
+                height: 90%;
+                width: 100%;
+                border: 1px solid white;
+                padding-top: 10px;
+                padding-left: 20px;
+                padding-bottom: 10px;
+            }
+
+            .i_info {
+                height: 100%;
+                width: 250px;
+                padding: 10px;
+                border-radius: 8px;
+                margin-left: 50px;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+            }
+
+            .imgg {
+                /* height: 100px; */
+                width: 500px;
+                height: 100%;
+                margin-left: 90px;
+                "
+
+            }
+
+            .topbody {
+                margin-top: 80px;
+                display: flex;
+                gap: 20px;
+            }
+
+
+            .content {
+                margin-left: 90px;
+            }
+
+            .con {
+                margin-top: 70px;
+            }
+
+            .content {
+                margin-left: 100px;
+            }
+
+            .heading {
+                margin-top: 10px;
+                font-size: 29px;
+            }
+
+            .app {
+                background-color: rgb(214, 145, 145);
+                border: rgb(214, 145, 145);
+                border-radius: 5px;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                font-size: 20px;
+            }
+
+            .pera {
+                width: 700px;
+                background-color: whitesmoke;
+                font-size: 15px;
+            }
+
+            .dropdown {
+                width: 700px;
+                background-color: whitesmoke;
+
+            }
+
+            .accordion-button {
+                display: flex;
+                justify-content: space-between;
+                justify-content: left;
+                font-size: 20px;
+            }
+
+            .accordion-header {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .accordion-button:hover {
+                color: red;
+
+            }
+
+            .accordion {
+                background: rgb(46, 28, 9);
+                font-size: 20px;
+            }
+
+            .sideslide {
+
+                height: 350px;
+                width: 25%;
+                border-radius: 10px;
+                border: 1px solid #f8f4f4;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+
+
+            }
+
+            .sideslidess {
+                margin-top: 50px;
+                display: flex;
+
+            }
+
+            .bestd {
+                color: orangered;
+                margin-top: 30px;
+                margin-left: 60px;
+                font-size: 15px;
+            }
+
+            .find {
+                margin-left: 50px;
+                color: black;
+                font-size: 25px;
+            }
+
+            .bestdeal {
+                background-color: whitesmoke;
+                margin-top: 40px;
+            }
+
+            .but {
+                background: black;
+                color: white;
+                width: 110px;
+                border-radius: 5px;
+                margin-right: 10px;
+                padding: px;
+                padding-left: px;
+                padding-right: px;
+                padding-left: px;
+                padding-top: 6px;
+                padding-bottom: 6px;
+                margin: 10px;
+                margin-right: 30px;
+            }
+
+            .but:hover {
+                background: orangered;
+                border: orangered;
+            }
+
+            .best {
+                display: flex;
+                gap: 200px;
+                margin-top: 0px;
+                padding-top: 10px;
+            }
+
+            .button {
+                margin-top: 70px;
+
+            }
+
+
+            .sideslide {
+                margin-left: 50px;
+                height: 220px;
+                width: 25%;
+                border-radius: 10px;
+                border: 1px solid #f8f4f4;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+                padding: 5px;
+                font-size: 10px;
+
+            }
+
+            .style {
+                color: black;
+                padding-left: 30px;
+                margin-top: px;
+            }
+
+            .slide {
+                color: gray;
+                padding-top: 2px;
+                padding-bottom: px;
+            }
+
+            .sideslidess {
+                margin-top: 0px;
+                display: flex;
+                gap: px;
+                height: 250px;
+            }
+
+            .dealimg {
+                width: 70%;
+                margin-left: 60px;
+            }
+
+            .extra {
+                margin-left: 20px;
+                width: 550px;
+                font-size: 10px;
+                margin-left: 10px;
+            }
+
+            .cal {
+                margin-left: 100px;
+                padding-top: 7px;
+                padding-bottom: 10px;
+                padding-right: 10 px;
+                color: aliceblue;
+
+            }
+
+            .foot {
+                background: 15px black;
+                color: aliceblue;
+                text-align: center;
+                margin-top: 80px;
+                font-size: 15px;
+                padding: 10px 10px 10px 10px;
+            }
+        }
+
+        @media (min-width:426px) and (max-width:768px) {
+            .header {
+                position: sticky;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 10px 10px;
+                background-color: white;
+                border-bottom: 1px solid #f0eaea;
+                color: gray;
+            }
+
+            .banner-content {
+                display: none;
+            }
+
+            .fa-envelope {
+                color: red;
+                margin-left: 10px;
+                padding: 4px;
+
+            }
+
+            .fa-map {
+                color: red;
+                margin-left: 20px;
+                padding: 4px;
+            }
+
+            .icons {
+                display: flex;
+                gap: 8px;
+
+            }
+
+            .fa-facebook:hover {
+                background: red;
+            }
+
+            .fa-twitter:hover {
+                background: red;
+            }
+
+            .fa-instagram:hover {
+                background: red;
+            }
+
+            .fa-linkedin:hover {
+                background: red;
+
+            }
+
+            .fa-brands {
+                width: 25px;
+                height: 25px;
+                background-color: gainsboro;
+                border-radius: 50%;
+                align-content: center;
+                justify-content: center;
+                padding: 4px;
+            }
+
+            .nav ul li a {
+                text-decoration: none;
+                color: black;
+            }
+
+            .main {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: px;
+            }
+
+            .nav {
+                margin-left: px;
+                padding-left: px;
+            }
+
+            ul {
+                margin-top: 40px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-left: 6px;
+                padding-left: 10px;
+                font-weight: bold;
+                gap: 20px;
+                font-size: 15px;
+                margin-top: 40px;
+
+            }
+
+            .fa-calendar {
+                border-bottom: 1px solid red;
+                height: 40px;
+                width: 40px;
+                border-radius: 50%;
+                background-color: red;
+                color: white;
+                padding: 10px;
+                gap: 20px;
+                padding-right: 30px;
+
+
+            }
+
+            .cal {
+                font-size: 18px;
+                font-weight: bold;
+                background-color: black;
+                color: red;
+                padding-left: 8pxpx;
+                border-radius: 80px;
+                align-content: center;
+                margin-left: 70px;
+            }
+
+            .navbar {
+                display: none;
+            }
+
+            .banner {
+                background-image: url('./assets/page-heading-bg.jpg');
+
+                background-size: cover;
+                background-position: center;
+                height: 400px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: white;
+                text-align: center;
+                position: relative;
+            }
+            .single{
+                font-size: 30px;
+            }
+            .home{
+           font-size: 15px;
+           width: 100px;
+           background-color:white;
+            }
+
+            .info_icon {
+                height: 90%;
+                width: 100%;
+                border: 1px solid white;
+                padding-top: 0px;
+                padding-left: 0px;
+                padding-bottom: 0px;
+            }
+
+            .i_info {
+                margin-top: 40px;
+                margin-bottom: 30px;
+                height: 80%;
+                width: 300px;
+                padding: 10px;
+                border-radius: 8px;
+                margin-right: 0px;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+            }
+
+            .imgg {
+                margin-top: 40px;
+                /* height: 100px; */
+                width: 350px;
+                height: 80%;
+                margin-left: 20px;
+            }
+
+            .topbody {
+                display: flex;
+                gap: 80px;
+
+            }
+
+            .content {
+                margin-left: 90px;
+            }
+
+            .con {
+                margin-top: 70px;
+            }
+
+            .content {
+                margin-left: 20px;
+            }
+
+            .heading {
+                margin-top: 10px;
+                font-size: 25px;
+            }
+
+            .app {
+                background-color: rgb(214, 145, 145);
+                border: rgb(214, 145, 145);
+                border-radius: 5px;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                font-size: 20px;
+            }
+
+            .pera {
+                width: 730px;
+                background-color: whitesmoke;
+                font-size: 15px;
+            }
+
+            .dropdown {
+                width: 730px;
+                background-color: whitesmoke;
+
+            }
+
+            .accordion-button {
+                display: flex;
+                justify-content: space-between;
+                justify-content: left;
+                font-size: 18px;
+            }
+
+            .accordion-header {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .accordion-button:hover {
+                color: red;
+
+            }
+
+            .accordion {
+                background: rgb(46, 28, 9);
+                font-size: 15px;
+            }
+
+            .bestdeal {
+                background-color: whitesmoke;
+                margin-top: 80px;
+            }
+
+            .but {
+                background: black;
+                color: white;
+                width: 110px;
+                border-radius: 5px;
+                margin-right: 10px;
+                padding-bottom: 6px;
+                margin: 10px;
+                margin-right: 30px;
+            }
+
+            .find {
+                font-size: 20px;
+                margin-left: 20px;
+            }
+
+            .but:hover {
+                background: orangered;
+                border: orangered;
+            }
+
+            .bestd {
+                font-size: 15px;
+                color: orangered;
+                margin-left: 20px;
+            }
+
+            .best {
+                display: flex;
+                gap: 100px;
+                margin-top: 0px;
+                padding-top: px;
+            }
+
+            .button {
+                margin-top: 30px;
+            }
+
+            .sideslide {
+                margin-left: 20px;
+                height: 280px;
+                width: 50%;
+                border-radius: 10px;
+                border: 1px solid #f8f4f4;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+                padding: 10px;
+                padding-bottom: 10px;
+
+            }
+
+            .style {
+                color: black;
+                margin-top: px;
+                padding: 10px;
+            }
+
+            .slide {
+                color: gray;
+                font-size: 10px;
+                padding-top: px;
+            }
+
+            .sideslidess {
+                margin-top: 30px;
+                display: flex;
+                gap: 0px;
+                height: 400px;
+            }
+
+            .dealimg {
+
+                width: 220px;
+                height: 70%;
+                margin-left: 30px;
+            }
+
+            .extra {
+                margin-left: 20px;
+                width: 550px;
+                font-size: 12px;
+                margin-left: 10px;
+            }
+
+            .cal {
+                margin-left: 20px;
+                padding-top: 7px;
+                padding-bottom: 10px;
+                padding-right: 10 px;
+                color: aliceblue;
+                font-size: 20px;
+
+            }
+
+            .foot {
+                background: 15px black;
+                color: aliceblue;
+                text-align: center;
+                margin-top: 80px;
+                font-size: 15px;
+                padding: 10px 10px 10px 10px;
+            }
+        }
+
+        @media(max-width:426px) {
+            .header {
+                display: none;
+            }
+
+            .toggle {
+                position: sticky;
+            }
+
+
+            #calender {
+                border: 1px solid orangered;
+                border-radius: 50%;
+                height: 35px;
+                width: 35px;
+                align-content: center;
+                text-align: center;
+                background-color: orangered;
+                margin-left: 9px;
+                padding-right: 20px;
+                position: relative;
+                top: px;
+                right: 26px;
+            }
+
+            .fa-calendar {
+
+                border-bottom: 1px solid red;
+                height: 20px;
+                width: 20px;
+                border-radius: 50%;
+                background-color: red;
+                color: white;
+                padding: 10px;
+                gap: 10px;
+                padding-right: 0px;
+
+
+            }
+
+            .scheduleee {
+                background-color: black;
+                color: orangered;
+                width: 200px;
+                height: 40px;
+                margin-right: 1200px;
+                border-bottom-left-radius: 100px;
+                border-bottom-right-radius: 100px;
+                border-top-right-radius: 100px;
+                border-top-left-radius: 100px;
+                padding-bottom: 20px;
+                padding-right: 20px;
+                padding-bottom: 20px;
+                align-content: center;
+                text-align: center;
+            }
+
+            .main {
+                display: none;
+            }
+
+            .banner {
+                display: none;
+                margin-left: 100px;
+            }
+
+            .hs {
+                margin-left: 70px;
+            }
+
+            .banner-content {
+                display: ;
+            }
+
+            .banner {
+                display: none;
+            }
+
+            .hom {
+                font-size: 12px;
+                margin-left: 150px;
+                color: rgb(252, 250, 250);
+                background-color: black;
+            }
+
+            .singl {
+                margin-left: ;
+                margin-left: 90px;
+            }
+
+            .info_icon {
+                margin-top: 15px;
+                height: 100%;
+                width: 100%;
+                border: 1px solid white;
+                padding-top: 0px;
+                padding-left: 30px;
+                font-size: 20px;
+                padding-bottom: 0px;
+            }
+
+            .i_info {
+                margin-top: 60px;
+                margin-bottom: 30px;
+                height: 40%;
+                width: 350px;
+                padding: 10px;
+                border-radius: 8px;
+                margin-left: 50px;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+            }
+
+            .imgg {
+                margin-top: 40px;
+                /* height: 100px; */
+                width: 350px;
+                height: 80%;
+                margin-left: 40px;
+            }
+
+            .app {
+                background-color: rgb(227, 171, 151);
+                border: rgb(227, 171, 152);
+                margin-left: 20px;
+                font-size: 20px;
+            }
+
+            .heading {
+                margin-left: 20px;
+                font-size: 25px;
+            }
+
+            .p {
+                margin-left: 25px;
+                font-size: 15px;
+
+            }
+
+            .accordion-button:hover {
+                color: orangered;
+            }
+
+            .accordion-body:hover {
+                color: orangered;
+            }
+
+            .bestd {
+                color: orangered;
+                margin-left: 20px;
+            }
+
+            .find {
+                margin-left: 20px;
+                font-size: 30px;
+            }
+
+            .but {
+                background-color: black;
+                color: white;
+                margin-left: 30px;
+                border-radius: 10px;
+
+            }
+
+            .but:hover {
+                background-color: orangered;
+                border: orangered;
+            }
+
+            .sideslide {
+                margin-top: 30px;
+                margin-left: 40px;
+                height: 300px;
+                width: 80%;
+                border-radius: 10px;
+                border: 1px solid #f8f4f4;
+                box-shadow: 3px 3px 20px 5px rgba(0, 0, 0, 0.12);
+                padding: 10px;
+                font-size: 20px;
+                padding-bottom: 10px;
+
+            }
+
+            .style {
+                color: black;
+                margin-top: px;
+                padding: 80px;
+                font-size: 15px;
+            }
+
+            .slide {
+                color: gray;
+                font-size: 10px;
+                padding-top: px;
+                font-size: 15px;
+            }
+
+
+            .dealimg {
+                margin-top: 30px;
+                width: 350px;
+                height: 0%;
+                margin-left: 35px;
+                border-radius: 10px;
+            }
+
+            .extra {
+                margin-top: 30px;
+                margin-left: 20px;
+                width: 350px;
+                font-size: 20px;
+                margin-left: 35px;
+            }
+
+            .cal {
+
+                margin-left: 20px;
+                padding-top: 7px;
+                padding-bottom: 10px;
+                padding-right: 10 px;
+                color: rgb(252, 253, 253);
+                font-size: 20px;
+                background-color: black;
+                border-radius: 60px;
+
+            }
+
+            .fa-solid {
+                height: 40px;
+                width: 40px;
+                border-radius: 50%;
+                background-color: orangered;
+                justify-content: center;
+                align-items: center;
+                justify-items: center;
+            }
+
+            .foot {
+
+                background: 15px black;
+                color: aliceblue;
+                text-align: center;
+                margin-top: 80px;
+                font-size: 12px;
+                padding: 10px 10px 10px 10px;
+
+            }
+
+            .fa-calendar {
+                color: rgb(253, 251, 250);
+                padding-left: 11px;
+                padding-top: 8px;
+            }
+
+
+        }
+    </style>
+</head>
+
+<body style="overflow-x: hidden;">
+    <!-- Main Header -->
+    <section class="container-fluid">
+        <section class="header">
+            <div class="i">
+                <i class="fa-solid fa-envelope"></i><span class="text">info@company.com</span>
+                <i class="fa-notdog-duo fa-solid fa-map"></i><span class="text">sunny isles Beach, FL 33160
+                </span>
+            </div>
+            <div class="icons">
+                <span> <i class="fa-brands fa-facebook"></i></span>
+                <span> <i class="fa-brands fa-twitter"></i></span>
+                <span> <i class="fa-brands fa-linkedin"></i></span>
+                <span><i class="fa-brands fa-instagram"></i></span>
+            </div>
+        </section>
+    </section>
+    <!-- Header -->
+    <section class="container-fluid">
+        <section class="main">
+            <h3 class="villa"><b>VILLA</b></h3>
+            <div class="nav">
+                <nav>
+                    <ul type="none">
+                        <li><a href="Home.html">Home</a></li>
+                        <li><a href="./properties.html">Properties</a></li>
+                        <li><a href="./propertydetails.html">Property Details</a></li>
+                        <li><a href="./contact us.html">Contact Us</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <span class="cal"><i class="fa-solid fa-calendar"></i> Schedule a visit</span>
+            </div>
+        </section>
+    </section>
+    <section class="toggle">
+        <nav class="navbar navbar-expand-lg bg-white">
+            <div class="container-fluid">
+                <a class="navbar-brand brand" href="#">
+                    <h3><b>VILLA</b></h3>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="./Home.html"><b>Home</b></a></li>
+                        <li class="nav-item"><a class="nav-link" href="./property.html"><b>Properties</b></a></li>
+                        <li class="nav-item"><a class="nav-link" href="./propertydetails.html"><b>Property
+                                    Details</b></a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="./contact.html"><b>Contact us</b></a></li>
+                        <div class="headsb"><button class="scheduleee"><i class="fa-solid fa-calendar"
+                                    style="color: white;" id="calender"></i>schedule a visit</button></div>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        </div>
+    </section>
+
+    <!-- Banner -->
+    <section class="banner">
+        <div class="banner-content">
+            <h4>
+                <span class="home">HOME/SINGLE PROPERTY</span>
+            </h4>
+            <h1 class="single"><b> SINGLE PROPERTY</b></h1>
+        </div>
+    </section>
+    <div class="banner-content">
+        <h4>
+            <span class="hom">HOME/SINGLE PROPERTY</span>
+        </h4>
+        <h1 class="singl"><b> SINGLE PROPERTY</b></h1>
+    </div>
+
+    <section class="topbody">
+        <div class="img">
+            <img class="imgg" src="./assets/property-01.jpg" alt="">
+        </div>
+
+        <div class="ccc">
+            <div class="i_info">
+                <div class="info_icon">
+                    <div class="d-flex aaa">
+                        <div>
+                            <img class="bbb" src="./assets/info-icon-01.png" alt="">
+                        </div>
+                        <div>
+                            <span style="margin-left:30px;"><strong>250 m2</strong><br><span
+                                    style="margin-left: 30px; color: grey;">Total Flate Space</span></span>
+                        </div>
+                    </div>
+                    <hr style="color: darkgrey;">
+                    <div class="d-flex aaa">
+                        <div>
+                            <img class="bbb" src="./assets/info-icon-02.png" alt="">
+                        </div>
+                        <div>
+                            <span style="margin-left:30px;"><strong>Contract</strong><br><span
+                                    style="margin-left: 30px; color: grey;"> Contract Ready</span></span>
+                        </div>
+                    </div>
+                    <hr style="color: darkgrey;">
+                    <div class="d-flex aaa">
+                        <div>
+                            <img class="bbb" src="./assets/info-icon-03.png" alt="">
+                        </div>
+                        <div>
+                            <span style="margin-left:30px;"> <strong>Payment</strong><br><span
+                                    style="margin-left: 30px; color: grey;">Payment Process</span></span>
+                        </div>
+                    </div>
+                    <hr style="color: darkgrey;">
+                    <div class="d-flex aaa">
+                        <div>
+                            <img class="bbb" src="./assets/info-icon-04.png" alt="">
+                        </div>
+                        <div>
+                            <span style="margin-left:30px;"> <strong>Safety</strong><br><span
+                                    style="margin-left: 30px; color: grey;">24/7 Under Control</span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+
+    </section>
+    <section class="content">
+        <div class="con">
+            <button class="app">Appartment</button>
+        </div>
+        <div>
+            <h4 class="heading" style="margin-top: 10px;"><b>24 New Street Miami,OR 24560</b></h4>
+            <div class="pera">
+                <p class="p">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Totam, maiores cum at nihil
+                    accusantium
+                    nisi, doloribus aliquid voluptas labore praesentium harum cumque ullam ipsa natus, reiciendis
+                    perspiciatis id fugiat vitae?
+                    Asperiores fugiat, laboriosam, cum vitae ea quam aspernatur dignissimos minus accusamus mollitia
+                    corrupti id? Quas, esse. Enim, reiciendis voluptas, earum numquam necessitatibus ea harum minima
+                    alias minus fugiat magni eius.
+                    Maiores, voluptatibus. Iste ad cumque, tempora culpa corporis, nisi aspernatur id iure pariatur,
+                    officiis expedita debitis harum ipsum voluptatem doloribus eaque sed ducimus omnis error dolor
+                    necessitatibus dolorum suscipit delectus.
+                    Consequatur voluptatum, inventore quaerat cumque temporibus amet itaque ducimus harum hic beatae
+                    dicta voluptatem laudantium facilis reiciendis fugit aspernatur sunt quisquam doloremque dolores
+                    delectus odit rem adipisci debitis? Iure, vero?
+                    Necessitatibus architecto doloribus fuga aliquid ratione iusto doloremque quibusdam nobis aliquam,
+                    itaque, temporibus in ipsam voluptas beatae magnam accusantium autem commodi, ea quia veniam numquam
+                    consequuntur illo minus velit. Tempore.
+                    Quasi hic voluptatem accusamus, rerum quas nisi saepe?
+            </div>
+        </div>
+        <div class="dropdown">
+            <div class="text">
+                <div class="accordion" id="accordionExample">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                Best useful links?
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show"
+                            data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                <strong>This is the second item’s accordion body.</strong>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                    How does this work?
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <strong>This is the second item’s accordion body.</strong>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                    Why is villa Agency the best?
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <strong>This is the third item’s accordion body.</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- BEST DEAL HEADE -->
+    <section class="bestdeal">
+        <div class="best ">
+            <div>
+                <p class="bestd">|BEST DEAL</p>
+                <h2 class="find"><B>Find Your Best Deal <br>Right Now!</B></h2>
+            </div>
+            <div>
+                <div class="button">
+                    <button class="but">Appartment</button>
+                    <button class="but">Villa House</button>
+                    <button class="but">Penthouse</button>
+                </div>
+
+            </div>
+        </div>
+        <section class="sideslidess">
+            <div class="sideslide">
+                <div>
+                    <div>
+                        <div>
+                            <span class="slide"> Total Flat space <b class="style"> 185m2</b></span>
+                        </div>
+                    </div>
+                    <hr>
+                    <span class="slide"> Floor number<b class="style" style="margin-left: 15px;"> 26th</b></span>
+                    <hr>
+                    <span class="slide"> Number of rooms<b class="style"> 4</b></span>
+                    <hr>
+                    <div>
+                        <span class="slide"> Parking Avaliable<b class="style"> YES</b></span>
+                    </div>
+                    <hr>
+                    <div>
+                        <span class="slide"> Payment Process<b class="style"> Bank</b></span>
+                    </div>
+                </div>
+            </div>
+            </div>
+            <div class="prop">
+                <img class="dealimg" src="./assets/deal-01.jpg" alt="">
+            </div>
+            <div class="extra">
+                <b>Extra info About Property</b>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quibusdam perspiciatis officiis quia.
+                    Aspernatur, amet. <br> Culpa obcaecati laudantium cupiditate natus repellendus vel nostrum, fuga
+                    dignissimos
+                    sint itaque deserunt voluptas debitis alias!</p>
+                <span class="cal">
+                    <i class="fa-solid fa-calendar" style="margin-top: 80px;"></i>Schedule a visit</span>
+            </div>
+            </div>
+        </section>
+    </section>
+    <p class="foot">
+        Copyright &copy; Villa A gency Co.,ltd,All rights reserved.Design:Divya</p>
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+</html>

@@ -1,0 +1,1851 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>PROPERTY</title>
+    <style>
+        @media(min-width:1441px) and (max-width:2560px) {
+            .header {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 10px 10px;
+                background-color: white;
+                border-bottom: 1px solid #f0eaea;
+                color: gray;
+                font-size: 25px;
+            }
+              .hp{
+                display: none;
+            }
+
+            .fa-envelope {
+                color: red;
+                margin-left: 10px;
+                padding: 5px;
+
+            }
+
+            .fa-map {
+                color: red;
+                margin-left: 20px;
+                padding: 5px;
+            }
+
+            .icons {
+                display: flex;
+                gap: 10px;
+
+            }
+
+            .fa-facebook:hover {
+                background: red;
+            }
+
+            .fa-twitter:hover {
+                background: red;
+            }
+
+            .fa-instagram:hover {
+                background: red;
+            }
+
+            .fa-linkedin:hover {
+                background: red;
+            }
+
+            .fa-brands {
+                width: 30px;
+                height: 30px;
+                background-color: gainsboro;
+                border-radius: 50%;
+                align-content: center;
+                justify-content: center;
+                padding: 6px;
+            }
+
+            .nav ul li a:hover {
+                color: red;
+            }
+
+            .nav ul li a {
+                text-decoration: none;
+                color: black;
+            }
+
+            .main {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 5px;
+
+            }
+
+            .villa {
+                margin-left: 40px;
+                margin-top: 40px;
+                font-size: 50px;
+            }
+            .toggle{
+                display: none;
+            }
+
+            .nav {
+                margin-left: 1000px;
+            }
+
+            ul {
+                margin-top: 40px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding-left: 0;
+                font-weight: bold;
+                gap: 50px;
+                font-size: 30px;
+                margin-top: 40px;
+            }
+
+            .fa-calendar {
+                border-bottom: 1px solid red;
+                height: 50px;
+                width: 50px;
+                border-radius: 50%;
+                background-color: red;
+                color: #ffffff;
+                padding: 12px;
+                font-size: 25px;
+                gap: 20px;
+                padding-right: 30px;
+            }
+
+            .cal {
+                font-size: 18px;
+                font-weight: bold;
+                background-color: black;
+                color: red;
+                padding-left: 0px;
+                border-radius: 80px;
+                align-content: center;
+                margin-left: 8px;
+                font-size: 30px;
+            }
+
+            .banner {
+                background-image: url('./assets/page-heading-bg.jpg');
+                background-size: cover;
+                background-position: center;
+                height: 600px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: white;
+                text-align: center;
+                position: relative;
+            }
+
+            .bheading {
+                border: 2px solid white;
+                color: black;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                background-color: white;
+                font-size: 25px;
+                width: 250px;
+                margin-left: 80px;
+            }
+            .bprop{
+                font-size: 70px;
+            }
+
+            .button {
+                margin-top: 90px;
+                display: flex;
+                gap: 150px;
+                padding: 5px 5px 5px 5px;
+                margin-left: 550px;
+            }
+            .but:hover {
+                background-color: orangered;
+                border-color: orangered;
+            }
+            .but {
+                background-color: black;
+                color: white;
+                border-radius: 10px;
+                padding-top: 10px;
+                padding-bottom: 10px;
+                width: 220px;
+                font-size: 35px;
+            }
+            .imgs {
+                height: 1000px;
+                width: 700PX;
+                border: 2px solid white;
+                margin-left: 110px; 
+                padding-left: 20px; 
+                border-radius: 5px;
+                padding-right: 20px;  
+                align-content: center;
+                background-color: whitesmoke;
+                border-radius: 10px;
+            }
+            .imgbody {
+                display:grid;
+                grid-template-columns:repeat(3, 1fr);
+                justify-items: center;
+                column-gap: 20px;
+                margin-top: 50px;
+                margin-right: 15%;
+                gap: 10px;
+
+                row-gap:80px;
+                margin-top: 80px;
+
+            }
+
+            .pic {
+                width: 100%;
+                height: 55%;
+                margin-left: px;
+                border-radius: 5px;
+            }
+            .luxury{
+                background-color: rgb(244, 198, 181); 
+                border-radius: 5px; 
+                border: rgb(244, 198, 181);
+            }
+
+            .price {
+                margin-top: 15px;
+                display: flex;
+                font-size: 30px;
+                gap: 300px;
+                padding-left: 10px;
+                margin-left: 20px;
+            }
+            .dprice{
+                color: orangered;
+                font-size: 30px;
+            }
+
+            .name{
+            align-content: center; 
+            padding-left: 30px;
+             margin-top: 15px;
+             font-size: 35px;
+            }
+            .infom {
+                display: flex;
+                font-size: 30px;
+                gap: 15px;
+                padding-left: 30px;
+            }
+            .infomn {
+                display: flex;
+                font-size: 30px;
+                gap: 15px;
+                padding-left: 30px;
+            }
+            .schu{
+            background-color: rgb(12, 12, 12); 
+            color: white;
+             border-radius: 30px;
+              padding-left: 25px;
+              padding-right: 25px;
+              font-size: 30px;
+              margin-left: 190px;
+             margin-top: 20px;
+             padding-top: 5px;
+             padding-bottom: 5px;
+            }
+            .numbers {
+                margin-top: 50px;
+                margin-left: 680px;
+            }
+            .number {
+                display: flex;
+                gap: 60px;
+                margin-left: 80px;
+            }
+
+            .num {
+                height: 50px;
+                width: 50px;
+                border-radius: 50%;
+                margin-left: 150px;
+                background-color: black;
+                color: white;
+                font-size: 35px;
+                padding-left: 15px;
+            }
+
+            .num:hover {
+                background-color: orangered;
+            }
+            .foot{
+                background: 25px black;
+                  color: aliceblue; 
+                   text-align:center;
+                    margin-top: 80px; 
+                    font-size: 30px;
+                 padding:40px 40px 40px 40px;
+            }
+
+        }
+
+        @media (min-width:1025px) and (max-width:1440px) {
+              .header {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 10px 10px;
+                background-color: white;
+                border-bottom: 1px solid #f0eaea;
+                color: gray;
+            }
+              .hp{
+                display: none;
+            }
+
+            .fa-envelope {
+                color: red;
+                margin-left: 10px;
+                padding: 4px;
+
+            }
+
+            .fa-map {
+                color: red;
+                margin-left: 20px;
+                padding: 4px;
+            }
+
+            .icons {
+                display: flex;
+                gap: 8px;
+
+            }
+
+            .fa-facebook:hover {
+                background: red;
+            }
+
+            .fa-twitter:hover {
+                background: red;
+            }
+
+            .fa-instagram:hover {
+                background: red;
+            }
+
+            .fa-linkedin:hover {
+                background: red;
+            }
+
+            .fa-brands {
+                width: 25px;
+                height: 25px;
+                background-color: gainsboro;
+                border-radius: 50%;
+                align-content: center;
+                justify-content: center;
+                padding: 4px;
+            }
+
+            .nav ul li a:hover {
+                color: red;
+            }
+
+            .nav ul li a {
+                text-decoration: none;
+                color: black;
+            }
+
+            .main {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 5px;
+            }
+            .toggle{
+                display: none;
+            }
+
+            .nav {
+                margin-left: 500px;
+            }
+
+            ul {
+                margin-top: 40px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding-left: 0;
+                font-weight: bold;
+                gap: 30px;
+                font-size: 18px;
+                margin-top: 40px;
+            }
+
+
+            .fa-calendar {
+                border-bottom: 1px solid red;
+                height: 40px;
+                width: 40px;
+                border-radius: 50%;
+                background-color: red;
+                color: white;
+                padding: 10px;
+                gap: 20px;
+                padding-right: 30px;
+
+
+            }
+
+            .cal {
+                font-size: 18px;
+                font-weight: bold;
+                background-color: black;
+                color: red;
+                padding-left: 0px;
+                border-radius: 80px;
+                align-content: center;
+                margin-left: 8px;
+            }
+
+            .banner {
+                background-image: url('./assets/page-heading-bg.jpg');
+                background-size: cover;
+                background-position: center;
+                height: 400px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: white;
+                text-align: center;
+                position: relative;
+            }
+             .bheading {
+                border: 2px solid white;
+                color: black;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                background-color: white;
+                font-size: 20px;
+                width: 200px;
+                margin-left: 70px;
+            }
+            .bprop{
+                font-size: 60px;
+            }
+
+
+            .button {
+                margin-top: 50px;
+                display: flex;
+                gap: 50px;
+                padding: 5px 5px 5px 5px;
+                margin-left: 400px;
+            }
+
+            .but:hover {
+                background-color: orangered;
+                border-color: orangered;
+            }
+
+            .but {
+
+                background-color: black;
+                color: white;
+                border-radius: 5px;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                width: 130px;
+            }
+                      
+            .imgs {
+                height: 500px;
+                width: 350PX;
+                border: 2px solid white;
+                margin-left: 90px; 
+                padding-left: 20px; 
+                border-radius: 5px;
+                padding-right: 20px;  
+                align-content: center;
+                background-color: whitesmoke;
+                border-radius: 10px;
+           
+            }
+            .imgbody {
+                display:grid;
+                grid-template-columns:repeat(3, 1fr);
+                justify-items: center;
+                column-gap: 20px;
+                margin-top: 50px;
+                margin-right: 15%;
+                /* gap:20px; */
+
+             row-gap:80px;
+            margin-top: 80px; 
+
+            }
+
+            .pic {
+                width: 100%;
+                height: 40%;
+                margin-left: px;
+                border-radius: 5px;
+            }
+            .luxury{
+                background-color: rgb(244, 198, 181); 
+                border-radius: 5px; 
+                border: rgb(244, 198, 181);
+                width: 100px;
+                font-size: 15px;
+                margin-left:px;
+            }
+
+            .price {
+                margin-top: 15px;
+                display: flex;
+                font-size: 30px;
+                gap: 70px;
+                padding-left: 10px;
+                margin-left: 10px;
+            }
+            .dprice{
+                color: orangered;
+                font-size: 15px;
+            }
+
+            .name{
+            align-content: center; 
+            padding-left: 30px;
+             margin-top: 15px;
+             font-size:15px;
+            }
+            .infom {
+                display: flex;
+                font-size: 15px;
+                gap: 15px;
+                padding-left: 30px;
+            }
+            .infomn {
+                display: flex;
+                font-size: 15px;
+                gap: 15px;
+                padding-left: 30px;
+            }
+            .schu{
+            background-color: rgb(12, 12, 12); 
+            color: white;
+            border-radius: 30px;
+            padding-left: 25px;
+            padding-right: 25px;
+            font-size: 15px;
+            margin-left: 70px;
+            margin-top: 10px;
+            padding-top: 5px;
+            padding-bottom: 5px;
+            }
+            .numbers {
+                margin-top: 50px;
+                margin-left: 380px;
+            }
+            .number {
+                display: flex;
+                gap: 20px;
+                margin-left: 100px;
+            }
+
+            .num {
+                height: 40px;
+                width: 40px;
+                border-radius: 50%;
+                margin-left: 55px;
+                background-color: black;
+                color: white;
+                font-size: 25px;
+                padding-left: 15px;
+            }
+
+            .num:hover {
+                background-color: orangered;
+            }
+            .foot{
+                background: 15px black;
+                  color: aliceblue; 
+                   text-align:center;
+                    margin-top: 80px; 
+                    font-size: 15px;
+                 padding:20px 20px 20px 20px;
+            }
+            
+
+        }
+
+        @media (min-width:769px) and (max-width:1024px) {
+            .header {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 10px 10px;
+                background-color: white;
+                border-bottom: 1px solid #f0eaea;
+                color: gray;
+            }
+             .hp{
+                display: none;
+            }
+            .fa-envelope {
+                color: red;
+                margin-left: 10px;
+                padding: 4px;
+
+            }
+
+            .fa-map {
+                color: red;
+                margin-left: 20px;
+                padding: 4px;
+            }
+
+            .icons {
+                display: flex;
+                gap: 8px;
+
+            }
+
+            .fa-facebook:hover {
+                background: red;
+            }
+
+            .fa-twitter:hover {
+                background: red;
+            }
+
+            .fa-instagram:hover {
+                background: red;
+            }
+
+            .fa-linkedin:hover {
+                background: red;
+            }
+
+            .fa-brands {
+                width: 25px;
+                height: 25px;
+                background-color: gainsboro;
+                border-radius: 50%;
+                align-content: center;
+                justify-content: center;
+                padding: 4px;
+            }
+
+            .nav ul li a:hover {
+                color: red;
+            }
+
+            .nav ul li a {
+                text-decoration: none;
+                color: black;
+            }
+
+            .main {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 5px;
+            }
+            .toggle{
+                display: none;
+            }
+
+            .nav {
+                margin-left: 200px;
+            }
+
+            ul {
+                margin-top: 40px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding-left: 0;
+                font-weight: bold;
+                gap: 50px;
+                font-size: 15px;
+                margin-top: 40px;
+            }
+
+            .fa-calendar {
+                border-bottom: 1px solid red;
+                height: 40px;
+                width: 40px;
+                border-radius: 50%;
+                background-color: red;
+                color: white;
+                padding: 10px;
+                gap: 20px;
+                padding-right: 30px;
+
+
+            }
+
+            .cal {
+                font-size: 18px;
+                font-weight: bold;
+                background-color: black;
+                color: red;
+                padding-left: 0px;
+                border-radius: 80px;
+                align-content: center;
+                margin-left: 8px;
+            }
+
+            .banner {
+                background-image: url('./assets/page-heading-bg.jpg');
+                background-size: cover;
+                background-position: center;
+                height: 400px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: white;
+                text-align: center;
+                position: relative;
+            }
+            .bheading {
+                border: 2px solid white;
+                color: black;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                background-color: white;
+                font-size: 15px;
+                width: 160px;
+                margin-left: 80px;
+            }
+            .bprop{
+                font-size: 35px;
+            }
+
+            .button {
+                margin-top: 90px;
+                display: flex;
+                gap: 50px;
+                padding: 5px 5px 5px 5px;
+                margin-left: 220px;
+            }
+
+            .but:hover {
+                background-color: orangered;
+                border-color: orangered;
+            }
+
+            .but {
+
+                background-color: black;
+                color: white;
+                border-radius: 5px;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                width: 100px;
+            }
+.imgs {
+                height: 500px;
+                width: 300PX;
+                border: 2px solid white;
+                margin-left: 20px; 
+                padding-left: 20px; 
+                border-radius: 5px;
+                padding-right: 20px;  
+                align-content: center;
+                background-color: whitesmoke;
+                border-radius: 10px;
+           
+            }
+            .imgbody {
+                display:grid;
+                grid-template-columns:repeat(3, 1fr);
+                justify-items: center;
+                column-gap: 20px;
+                margin-top: 50px;
+                margin-right: 15%;
+                /* gap:20px; */
+
+             row-gap:80px;
+            margin-top: 80px; 
+
+            }
+
+            .pic {
+                width: 100%;
+                height: 40%;
+                margin-left: px;
+                border-radius: 5px;
+            }
+            .luxury{
+                background-color: rgb(244, 198, 181); 
+                border-radius: 5px; 
+                border: rgb(244, 198, 181);
+                width: 100px;
+                font-size: 12px;
+                margin-right:px;
+            }
+
+            .price {
+                margin-top: 15px;
+                display: flex;
+                font-size: 30px;
+                gap: 50px;
+                padding-left: 10px;
+                margin-left: 10px;
+            }
+            .dprice{
+                color: orangered;
+                font-size: 15px;
+            }
+
+            .name{
+            align-content: center; 
+            padding-left: 30px;
+             margin-top: 15px;
+             font-size:14px;
+            }
+            .infom {
+                display: flex;
+                font-size: 12px;
+                gap: 10px;
+                padding-left: 30px;
+            }
+            .infomn {
+                display: flex;
+                font-size: 12px;
+                gap: 10px;
+                padding-left: 30px;
+            }
+            .schu{
+            background-color: rgb(12, 12, 12); 
+            color: white;
+            border-radius: 30px;
+            padding-left: 25px;
+            padding-right: 25px;
+            font-size: 13px;
+            margin-left: 55px;
+            margin-top: 10px;
+            padding-top: 5px;
+            padding-bottom: 5px;
+            }
+            .numbers {
+                margin-top: 50px;
+                margin-left: 200px;
+            }
+            .number {
+                display: flex;
+                gap: 15px;
+                margin-left: 100px;
+            }
+
+            .num {
+                height: 30px;
+                width: 30px;
+                border-radius: 50%;
+                margin-left: 45px;
+                background-color: black;
+                color: white;
+                font-size: 15px;
+                padding-left: 10px;
+                padding-top: 5px;
+            }
+
+            .num:hover {
+                background-color: orangered;
+            }
+            .foot{
+                background: 15px black;
+                  color: aliceblue; 
+                   text-align:center;
+                    margin-top: 40px; 
+                    font-size: 12px;
+                 padding:10px 10px 10px 10px;
+            }
+            
+
+        }
+
+        @media (min-width:426px) and (max-width:768px) {
+            .header {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 10px 10px;
+                background-color: white;
+                border-bottom: 1px solid #f0eaea;
+                color: gray;
+            }
+
+            .fa-envelope {
+                color: red;
+                margin-left: 10px;
+                padding: 4px;
+
+            }
+
+            .fa-map {
+                color: red;
+                margin-left: 20px;
+                padding: 4px;
+            }
+
+            .icons {
+                display: flex;
+                gap: 8px;
+
+            }
+
+            .fa-facebook:hover {
+                background: red;
+            }
+
+            .fa-twitter:hover {
+                background: red;
+            }
+
+            .fa-instagram:hover {
+                background: red;
+            }
+
+            .fa-linkedin:hover {
+                background: red;
+            }
+
+            .fa-brands {
+                width: 25px;
+                height: 25px;
+                background-color: gainsboro;
+                border-radius: 50%;
+                align-content: center;
+                justify-content: center;
+                padding: 4px;
+            }
+
+            .nav ul li a:hover {
+                color: red;
+            }
+
+            .nav ul li a {
+                text-decoration: none;
+                color: black;
+            }
+
+            .main {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 5px;
+            }
+            .toggle{
+                display: none;
+            }
+            .hp{
+                display: none;
+            }
+
+            .nav {
+                margin-left:50px;
+            }
+
+            ul {
+                margin-top: 40px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding-left: 0;
+                font-weight: bold;
+                gap: 20px;
+                font-size: 15px;
+                margin-top: 40px;
+            }
+
+            .fa-calendar {
+                border-bottom: 1px solid red;
+                height: 40px;
+                width: 40px;
+                border-radius: 50%;
+                background-color: red;
+                color: white;
+                padding: 10px;
+                gap: 20px;
+                padding-right: 30px;
+
+
+            }
+
+            .cal {
+                font-size: 18px;
+                font-weight: bold;
+                background-color: black;
+                color: red;
+                padding-left: 0px;
+                border-radius: 80px;
+                align-content: center;
+                margin-left: 8px;
+            }
+
+            .banner {
+                background-image: url('./assets/page-heading-bg.jpg');
+                background-size: cover;
+                background-position: center;
+                height: 300px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: white;
+                text-align: center;
+                position: relative;
+            }
+              .bheading {
+                border: 2px solid white;
+                color: black;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                background-color: white;
+                font-size: 12px;
+                width: 130px;
+                margin-left: 50px;
+            }
+            .bprop{
+                font-size: 35px;
+            }
+            
+            .button {
+                margin-top: 50px;
+                display: flex;
+                gap: 20px;
+                padding: 5px 5px 5px 5px;
+                margin-left: 150px;
+            }
+
+            .but:hover {
+                background-color: orangered;
+                border-color: orangered;
+            }
+
+            .but {
+
+                background-color: black;
+                color: white;
+                border-radius: 5px;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                width: 100px;
+            }
+            .imgs {
+                height: 1000px;
+                width: 650PX;
+                border: 2px solid white;
+                margin-left: 60px; 
+                padding-left: 20px; 
+                border-radius: 5px;
+                padding-right: 20px;  
+                align-content: center;
+                background-color: whitesmoke;
+                border-radius: 10px;
+           
+            }
+            .imgbody {
+                display:grid;
+                grid-template-columns:repeat(1, 1fr);
+                justify-items: center;
+                column-gap: 20px;
+                margin-top: 50px;
+                margin-right: 15%;
+                /* gap:20px; */
+
+             row-gap:80px;
+            margin-top: 80px; 
+
+            }
+
+            .pic {
+                width: 100%;
+                height: 60%;
+                margin-left: px;
+                border-radius: 5px;
+            }
+            .luxury{
+                background-color: rgb(244, 198, 181); 
+                border-radius: 5px; 
+                border: rgb(244, 198, 181);
+                width: 150px;
+                font-size: 20px;
+                margin-right:px;
+            }
+
+            .price {
+                margin-top: 15px;
+                display: flex;
+                font-size: 35px;
+                gap: 270px;
+                padding-left: 15px;
+                margin-left: 15px;
+            }
+            .dprice{
+                color: orangered;
+                font-size: 25px;
+            }
+
+            .name{
+            align-content: center; 
+            padding-left: 30px;
+             margin-top: 15px;
+             font-size:30px;
+            }
+            .infom {
+                display: flex;
+                font-size: 25px;
+                gap: 50px;
+                padding-left: 30px;
+            }
+            .infomn {
+                display: flex;
+                font-size: 25px;
+                gap: 40px;
+                padding-left: 30px;
+            }
+            .schu{
+            background-color: rgb(12, 12, 12); 
+            color: white;
+            border-radius: 30px;
+            padding-left: 25px;
+            padding-right: 25px;
+            font-size: 25px;
+            margin-left: 200px;
+            margin-top: 10px;
+            padding-top: 5px;
+            padding-bottom: 5px;
+            }
+            .numbers {
+                margin-top: 50px;
+                margin-left: 200px;
+            }
+            .number {
+                display: flex;
+                gap: 15px;
+                margin-left: 0px;
+            }
+
+            .num {
+                height: 30px;
+                width: 30px;
+                border-radius: 50%;
+                margin-left: 45px;
+                background-color: black;
+                color: white;
+                font-size: 15px;
+                padding-left: 10px;
+                padding-top: 5px;
+            }
+
+            .num:hover {
+                background-color: orangered;
+            }
+            .foot{
+                background: 15px black;
+                  color: aliceblue; 
+                   text-align:center;
+                    margin-top: 40px; 
+                    font-size: 15px;
+                 padding:10px 10px 10px 10px;
+            }
+        }
+
+        @media (max-width:426px) {
+                     .header {
+                        display: none;
+                /* display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 10px 10px;
+                background-color: white;
+                border-bottom: 1px solid #f0eaea;
+                color: gray; */
+            }
+
+            /* .fa-envelope {
+                color: red;
+                margin-left: 10px;
+                padding: 4px;
+
+            } */
+
+            /* .fa-map {
+                color: red;
+                margin-left: 20px;
+                padding: 4px;
+            }
+
+            .icons {
+                display: flex;
+                gap: 8px;
+
+            } */
+/* 
+            .fa-facebook:hover {
+                background: red;
+            }
+
+            .fa-twitter:hover {
+                background: red;
+            }
+
+            .fa-instagram:hover {
+                background: red;
+            }
+
+            .fa-linkedin:hover {
+                background: red;
+            } */
+/* 
+            .fa-brands {
+                width: 25px;
+                height: 25px;
+                background-color: gainsboro;
+                border-radius: 50%;
+                align-content: center;
+                justify-content: center;
+                padding: 4px;
+            } */
+
+            .nav ul li a:hover {
+                color: red;
+            }
+              /* .scheduleee{
+      background-color: black;
+      color: orangered;
+      width: 200px;
+      height: 40px;
+      margin-right: 1200px;
+      border-bottom-left-radius: 100px;
+      border-bottom-right-radius: 100px;
+      border-top-right-radius: 100px;
+      border-top-left-radius: 100px; 
+      padding-bottom: 20px;
+      padding-right: 20px;
+      padding-bottom: 20px;
+      align-content: center;
+      text-align: center;
+    } */
+
+     #calender {
+      border: 1px solid orangered;
+      border-radius: 50%;
+      height: 35px;
+      width: 35px;
+      align-content: center;
+      text-align: center;
+      background-color: orangered;
+      margin-left: 9px;
+      padding-right: 20px;
+      position: relative;
+      top:px;
+    right: 26px;
+    }
+    .fa-calendar {
+             
+                border-bottom: 1px solid red;
+                height: 20px;
+                width: 20px;
+                border-radius: 50%;
+                background-color: red;
+                color: white;
+                padding: 10px;
+                gap: 10px;
+                padding-right: 0px;
+
+
+            }
+             /* .schuduleee{
+                background-color: rgb(12, 12, 12);
+                color: white;
+                border-radius: 30px;
+                padding-left: 30px;
+                padding-right: 25px;
+                margin-left: 50px;
+                margin-top: 10px;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                font-size: 20px;
+            }   */
+             .scheduleee{
+      background-color: black;
+      color: orangered;
+      width: 200px;
+      height: 40px;
+      margin-right: 1200px;
+      border-bottom-left-radius: 100px;
+      border-bottom-right-radius: 100px;
+      border-top-right-radius: 100px;
+      border-top-left-radius: 100px; 
+      padding-bottom: 20px;
+      padding-right: 20px;
+      padding-bottom: 20px;
+      align-content: center;
+      text-align: center;
+    }
+/* 
+            .nav ul li a {
+                text-decoration: none;
+                color: black;
+            } */
+
+            .main {
+                display: none;
+                /* display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 5px; */
+            }
+
+            /* .nav {
+                margin-left:50px;
+            } */
+
+      
+             /* .nav-item {
+      margin-left: 30px;
+      margin-right: 30px;
+    } */ 
+
+            /* .fa-calendar {
+                border-bottom: 1px solid red;
+                height: 40px;
+                width: 40px;
+                border-radius: 50%;
+                background-color: red;
+                color: white;
+                padding: 10px;
+                gap: 20px;
+                padding-right: 30px;
+
+
+            } */
+/* 
+            .cal {
+                font-size: 18px;
+                font-weight: bold;
+                background-color: black;
+                color: red;
+                padding-left: 0px;
+                border-radius: 80px;
+                align-content: center;
+                margin-left: 8px;
+            } */
+
+            .banner {
+                display: none;
+                /* background-image: url('../Assets/page-heading-bg.jpg');
+                background-size: cover;
+                background-position: center;
+                height: 300px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: white;
+                text-align: center;
+                position: relative; */
+            }
+            .hp{
+            margin-left: 80px;
+
+            }
+              .bheading {
+                border: 2px solid rgb(6, 6, 6);
+                color: rgb(255, 253, 253);
+                padding-top: 5px;
+                padding-bottom: 5px;
+                background-color: rgb(8, 8, 8);
+                font-size: 12px;
+                width: 110px;
+                margin-left: 50px;
+            }
+            .bprop{
+                font-size: 35px;
+            }
+            
+            .button {
+                margin-top: 50px;
+                display: flex;
+                gap: 10px;
+                /* padding: 5px 5px 5px 5px; */
+                margin-left:2px;
+            }
+
+            .but:hover {
+                background-color: orangered;
+                border-color: orangered;
+            }
+
+            .but {
+
+                background-color: black;
+                color: white;
+                border-radius: 5px;
+                /* padding-top: 5px;
+                padding-bottom: 5px; */
+                width: 95px;
+            }
+            .imgs {
+                height: 550px;
+                width: 350PX;
+                border: 2px solid white;
+                margin-left: 35px; 
+                padding-left: 20px; 
+                border-radius: 5px;
+                padding-right: 20px;  
+                align-content: center;
+                background-color: whitesmoke;
+                border-radius: 10px;
+           
+            }
+            .imgbody {
+                display:grid;
+                grid-template-columns:repeat(1, 1fr);
+                justify-items: center;
+                column-gap: 20px;
+                margin-top: 50px;
+                margin-right: 15%;
+                /* gap:20px; */
+
+             row-gap:80px;
+            margin-top: 80px; 
+
+            }
+
+            .pic {
+                width: 100%;
+                height: 50%;
+                margin-left: px;
+                border-radius: 5px;
+            }
+            .luxury{
+                background-color: rgb(244, 198, 181); 
+                border-radius: 5px; 
+                border: rgb(244, 198, 181);
+                width: 100px;
+                font-size: 15px;
+                margin-right:px;
+            }
+
+            .price {
+                margin-top: 15px;
+                display: flex;
+                font-size: 15px;
+                gap: 90px;
+                padding-left:px;
+                margin-left: 15px;
+            }
+            .dprice{
+                color: orangered;
+                font-size: 15px;
+            }
+
+            .name{
+            align-content: center; 
+            padding-left: 10px;
+             margin-top: 15px;
+             font-size:15px;
+            }
+            .infom {
+                display: flex;
+                font-size: 15px;
+                gap: 10px;
+                padding-left: 10px;
+            }
+            .infomn {
+                display: flex;
+                font-size: 15px;
+                gap: 10px;
+                padding-left: 10px;
+            }
+            .schu{
+            background-color: rgb(12, 12, 12); 
+            color: white;
+            border-radius: 30px;
+            padding-left: px;
+            padding-right: px;
+            font-size: 15px;
+            margin-left: 50px;
+            margin-top: px;
+            padding-top: 5px;
+            padding-bottom: 5px;
+            width: 150px;
+            }
+            .numbers {
+                margin-top: 20px;
+                margin-left: 100px;
+            }
+            .number {
+                display: flex;
+                gap: 10px;
+                margin-left: 0px;
+            }
+
+            .num {
+                height: 30px;
+                width: 30px;
+                border-radius: 50%;
+                margin-left: 10px;
+                background-color: black;
+                color: white;
+                font-size: 15px;
+                padding-left: 8px;
+                padding-top: px;
+            }
+
+            .num:hover {
+                background-color: orangered;
+            }
+            .foot{
+                background: 15px black;
+                  color: aliceblue; 
+                   text-align:center;
+                    margin-top: 40px; 
+                    font-size: 10px;
+                 padding:10px 10px 10px 10px;
+            }
+        }
+        
+    </style>
+</head>
+
+<body style="overflow-x: hidden;">
+    <!-- Main Header -->
+    <section class="header">
+        <div class="i">
+            <i class="fa-solid fa-envelope"></i> info@company.com
+            <i class="fa-notdog-duo fa-solid fa-map"></i> sunny isles Beach, FL 33160
+        </div>
+        <div class="icons">
+            <span> <i class="fa-brands fa-facebook"></i></span>
+            <span> <i class="fa-brands fa-twitter"></i></span>
+            <span> <i class="fa-brands fa-linkedin"></i></span>
+            <span><i class="fa-brands fa-instagram"></i></span>
+        </div>
+    </section>
+    <!-- Header -->
+    <section class="main">
+        <h3 class="villa"><b>VILLA</b></h3>
+        <div class="nav">
+            <nav>
+                <ul type="none">
+                    <li><a href="./Home.html">Home</a></li>
+                    <li><a href="./property.html">Properties</a></li>
+                    <li><a href="./propertydetails.html">Properties Details</a></li>
+                    <li><a href="./contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+        <span class="cal"> <i class="fa-solid fa-calendar"></i> Schedule a visit</span>
+        </div>
+    </section>
+    <section class="toggle">
+            <nav class="navbar navbar-expand-lg bg-white">
+                <div class="container-fluid">
+                    <a class="navbar-brand brand" href="#">
+                        <h3><b>VILLA</b></h3>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item"><a class="nav-link" href="./Home.html"><b>Home</b></a></li>
+                            <li class="nav-item"><a class="nav-link" href="./property.html"><b>Properties</b></a></li>
+                            <li class="nav-item"><a class="nav-link" href="./propertydetails.html"><b>Property Details</b></a>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="./contact.html"><b>Contact us</b></a></li>
+                            <div class="headsb"><button class="scheduleee"><i class="fa-solid fa-calendar"
+                                        style="color: white;" id="calender"></i>schedule a visit</button></div>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </section>
+    <!-- Banner -->
+    <section class="banner">
+        <div class="banner-content">
+            <h4 class="bheading">
+                HOME/PROPERTIES</h4>
+            <h1 class="bprop"><b>PROPERTIES</b></h1>
+        </div>
+        </section>
+         <section class="hp">
+            <h4 class="bheading">
+                HOME/PROPERTIES</h4>
+            <h1 class="bprop"><b>PROPERTIES</b></h1>
+        
+    </section>
+    <!-- BODY -->
+    <section>
+        <div class="button">
+            <button class="but">Show All</button>
+            <button class="but">Apartment</button>
+            <button class="but">Villa House</button>
+            <button class="but"> Penthouse</button>
+        </div>
+    </section>
+    <!-- PRODUCTS -->
+    <section class="imgbody">
+        <div class="imgs">
+            <img class="pic" src="./assets/property-01.jpg" alt="">
+            <div class="price">
+                <button
+                  class="luxury">Luxury
+                    Villa</button>
+                <h6 class="dprice"><b>$2.264.000</b></h6>
+            </div>
+            <p class="name"><b>18 New Street Miami,OR
+                    97219</b></p>
+            <div class="infom">
+                <p style="color: grey;">Bedrooms: <b style="color: black;">8</b></p>
+                <p style="color: grey; ">Bathrooms: <b style="color: black;">8 </b></p>
+            </div>
+            <div class="infomn">
+                <p style="color: grey;">Area: <b style="color: black;">545m2</b></p>
+                <p style="color: grey;">Floor: <b style="color: black;">3</b></p>
+                <p style="color: grey;">Parking: <b style="color: black;">6 Spots</b></p>
+            </div>
+            <hr>
+            <button
+               class="schu">Schudule
+                a Visit</button>
+        </div>
+        <div class="imgs">
+            <img class="pic" src="./assets/property-02.jpg" alt="">
+            <div class="price">
+                <button
+                   class="luxury">Luxury
+                    Villa</button>
+                <h6 class="dprice"><b>$1.180.000</b></h6>
+            </div>
+            <p class="name"><b>54 Mid Street Florida, OR 27001
+                </b></p>
+            <div class="infom">
+                <p style="color: grey;">Bedrooms: <b style="color: black;">6</b></p>
+                <p style="color: grey; ">Bathrooms: <b style="color: black;">5 </b></p>
+            </div>
+            <div class="infomn">
+                <p style="color: grey;">Area: <b style="color: black;">450m2</b></p>
+                <p style="color: grey;">Floor: <b style="color: black;">3</b></p>
+                <p style="color: grey;">Parking: <b style="color: black;">8 Spots</b></p>
+            </div>
+            <hr>
+            <button
+                class="schu">Schudule
+                a Visit</button>
+        </div>
+        <div class="imgs">
+            <img class="pic" src="./assets/property-03.jpg" alt="">
+            <div class="price">
+                <button
+                class="luxury">Luxury
+                    Villa</button>
+                <h6 class="dprice"><b>$1.460.000</b></h6>
+            </div>
+            <p class="name"><b>26 Old Street Miami,OR
+                    38540</b></p>
+            <div class="infom">
+                <p style="color: grey;">Bedrooms: <b style="color: black;">5</b></p>
+                <p style="color: grey; ">Bathrooms: <b style="color: black;">4</b></p>
+                <p style="color: grey;">Area: <b style="color: black;">225m2</b></p>
+            </div>
+            <div class="infomn">
+
+                <p style="color: grey;">Floor: <b style="color: black;">3</b></p>
+                <p style="color: grey;">Parking: <b style="color: black;">10Spots</b></p>
+            </div>
+            <hr>
+            <button
+               class="schu">Schudule
+                a Visit</button>
+        </div>
+        <div class="imgs">
+            <img class="pic" src="./assets/property-04.jpg" alt="">
+            <div class="price">
+                <button
+            class="luxury">Apartment
+                </button>
+                <h6 class="dprice"><b>$584.500</b></h6>
+            </div>
+            <p class="name"><b>12 New Street Miami,OR
+                    12650</b></p>
+            <div class="infom">
+                <p style="color: grey;">Bedrooms: <b style="color: black;">4</b></p>
+                <p style="color: grey; ">Bathrooms: <b style="color: black;">3</b></p>
+                <p style="color: grey;">Area: <b style="color: black;">125m2</b></p>
+            </div>
+            <div class="infomn">
+
+                <p style="color: grey;">Floor: <b style="color: black;">25th</b></p>
+                <p style="color: grey;">Parking: <b style="color: black;">2 cars</b></p>
+            </div>
+            <hr>
+            <button
+                class="schu">Schudule
+                a Visit</button>
+        </div>
+        <div class="imgs">
+            <img class="pic" src="./assets/property-05.jpg" alt="">
+            <div class="price">
+                <button
+class="luxury">Penthouse
+                </button>
+                <h6 class="dprice"><b>$925.600</b></h6>
+            </div>
+            <p class="name"><b>34 Beach Street Miami,OR
+                    42680</b></p>
+            <div class="infom">
+                <p style="color: grey;">Bedrooms: <b style="color: black;">4</b></p>
+                <p style="color: grey; ">Bathrooms: <b style="color: black;">4</b></p>
+                <p style="color: grey;">Area: <b style="color: black;">180m2</b></p>
+
+            </div>
+            <div class="infomn">
+
+                <p style="color: grey;">Floor: <b style="color: black;">33th</b></p>
+                <p style="color: grey;">Parking: <b style="color: black;">2 cars</b></p>
+            </div>
+            <hr>
+            <button
+               class="schu">Schudule
+                a Visit</button>
+        </div>
+        <div class="imgs">
+            <img class="pic" src="./assets/property-06.jpg" alt="">
+            <div class="price">
+                <button
+            class="luxury">Modern
+                    Condo
+                </button>
+                <h6 class="dprice"><b>$450.000</b></h6>
+            </div>
+            <p class="name"><b>22 New Street Portland,OR
+                    16540</b></p>
+            <div class="infom">
+                <p style="color: grey;">Bedrooms: <b style="color: black;">3</b></p>
+                <p style="color: grey; ">Bathrooms: <b style="color: black;">2 </b></p>
+                <p style="color: grey;">Area: <b style="color: black;">165m2</b></p>
+            </div>
+            <div class="infomn">
+
+                <p style="color: grey;">Floor: <b style="color: black;">26th</b></p>
+                <p style="color: grey;">Parking: <b style="color: black;">3 cars</b></p>
+            </div>
+            <hr>
+            <button
+               class="schu">Schudule
+                a Visit</button>
+        </div>
+        <div class="imgs">
+            <img class="pic" src="./assets/property-03.jpg" alt="">
+            <div class="price">
+                <button
+                   class="luxury">Luxury
+                    Villa</button>
+                <h6 class="dprice"><b>$980.000</b></h6>
+            </div>
+            <p class="name"><b>14 Mid Street Miami, OR 36450
+                </b></p>
+            <div class="infom">
+                <p style="color: grey;">Bedrooms: <b style="color: black;">6</b></p>
+                <p style="color: grey; ">Bathrooms: <b style="color: black;">5 </b></p>
+            </div>
+            <div class="infomn">
+                <p style="color: grey;">Area: <b style="color: black;">560m2</b></p>
+                <p style="color: grey;">Floor: <b style="color: black;">3</b></p>
+                <p style="color: grey;">Parking: <b style="color: black;">12 Spots</b></p>
+            </div>
+            <hr>
+            <button
+                class="schu">Schudule
+                a Visit</button>
+        </div>
+        <div class="imgs">
+            <img class="pic" src="./assets/property-02.jpg" alt="">
+            <div class="price">
+                <button
+                   class="luxury">Luxury
+                    Villa</button>
+                <h6 class="dprice"><b>$1.520.000</b></h6>
+            </div>
+            <p class="name"><b>26 Old Street Miami, OR 12870
+                </b></p>
+            <div class="infom">
+                <p style="color: grey;">Bedrooms: <b style="color: black;">12</b></p>
+                <p style="color: grey; ">Bathrooms: <b style="color: black;">15 </b></p>
+            </div>
+            <div class="infomn">
+                <p style="color: grey;">Area: <b style="color: black;">380m2</b></p>
+                <p style="color: grey;">Floor: <b style="color: black;">3</b></p>
+                <p style="color: grey;">Parking: <b style="color: black;">14 Spots</b></p>
+            </div>
+            <hr>
+            <button
+                class="schu">Schudule
+                a Visit</button>
+        </div>
+        <div class="imgs">
+            <img class="pic" src="./assets/property-01.jpg" alt="">
+            <div class="price">
+                <button
+                   class="luxury">Luxury
+                    Villa</button>
+                <h6 class="dprice"><b>$3.145.000</b></h6>
+            </div>
+            <p class="name"><b>34 new Street Miami, OR 24650
+                </b></p>
+            <div class="infom">
+                <p style="color: grey;">Bedrooms: <b style="color: black;">10</b></p>
+                <p style="color: grey; ">Bathrooms: <b style="color: black;">12 </b></p>
+            </div>
+            <div class="infomn">
+                <p style="color: grey;">Area: <b style="color: black;">860m2</b></p>
+                <p style="color: grey;">Floor: <b style="color: black;">3</b></p>
+                <p style="color: grey;">Parking: <b style="color: black;">10 Spots</b></p>
+            </div>
+            <hr>
+            <button
+                class="schu">Schudule
+                a Visit</button>
+        </div>
+    </section>
+    <section class="numbers">
+        <div class="number">
+            <p class="num">1</p>
+            <p class="num">2</p>
+            <p class="num">3
+        
+            <p class="num">&gt;&gt;</p>
+        </div>
+    </section>
+    <section class="footer">
+
+        <p
+           class="foot">
+            Copyright &copy;2028 Villa A gency Co.,ltd,All rights reserved.Design:Divya</p>
+    </section>
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+</html>
